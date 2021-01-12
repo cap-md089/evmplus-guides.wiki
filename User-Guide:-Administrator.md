@@ -1,0 +1,2 @@
+1. An administrator is someone responsible for assigning roles within the site
+1. In addition to all permissions of a Manager, Administrators have permission to modify member permissions within their unit
