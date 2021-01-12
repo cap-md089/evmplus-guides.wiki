@@ -7,6 +7,7 @@ Information on the calendar which is publicly available includes event arrangeme
         2. The main presentation is a monthly view.  To view the monthly calendar, follow these steps:
             1. Browse to https://md.evmplus.org
                 * ![Main Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_a_Main.png)
+
             2. Click on the "Calendar" tab.  Events are color-coded to indicate their status:
                 1. Teal = Tentative
                 2. Dark Blue = Confirmed or Complete
@@ -14,11 +15,14 @@ Information on the calendar which is publicly available includes event arrangeme
                 4. Red = Cancelled
                 5. Green = Team Event
                     * ![Calendar View](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_b_CalendarView.png)
+
     2. External website Google Calendar presentation
         1. This is what the Google Calendar looks like when it is embeded directly into a custom web page (such as the Maryland Wing website)
             * ![Calendar Embed](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_c_CalendarEmbed.png)
+
         2. This is what the Google Calendar looks like when it is embeded into a SiteViz NHQ sponsored website (available to all CAP units for free)
             * ![SiteViz Embed](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_d_CalendarSiteViz.png)
+
 2. View public event information
     1. Event manager website event detail presentation
         1. This view is presented directly from the event manager website and is always available regardless of other configuration options
@@ -26,10 +30,13 @@ Information on the calendar which is publicly available includes event arrangeme
             1. Browse to https://md.evmplus.org
             2. Click on the "Calendar" tab.  
                 * ![EvMPlus Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_a_Main.png)
+
             3. Click on a color coded event name in the monthly view.
                 * ![EvMPlus Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_b_CalendarView.png)
+
             4. Event details will be displayed in a dedicated page like the example below.
                 * ![EvMPlus Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_e_EventDetails.png)
+
     2. Google calendar event detail presentation
         1. This view is presented from an embedded Google calendar.
         2. To display this event information, browse to an embedded Google calendar and click on an event.  
