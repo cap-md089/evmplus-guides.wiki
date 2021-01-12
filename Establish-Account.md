@@ -1,7 +1,7 @@
 ## Establishing an EvMPlus account
 1. Browse to [https://md.evmplus.org](https://md.evmplus.org)
 2. Click on "Sign In" as shown below
-    * ![Sign In](https://drive.google.com/uc?export=download&id=1NhDPLbfs95cPZNSYtHfbph-7Ug4ojXdj)
+    * ![Sign In](files/01_a_Signin)
 3. Read the Terms and conditions by clicking on the word "here" as circled below.
     * ![Terms and Conditions](https://drive.google.com/uc?export=download&id=1FhsELtdE7Xm6OeUmRicMvC1x9jEWdZWf)
 4. Read the Privacy Policy by clicking on the words "this page" as circled below.
