@@ -17,10 +17,11 @@ Information on the calendar which is publicly available includes event arrangeme
                     * ![Calendar View](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_b_CalendarView.png)
 
     2. External website Google Calendar presentation
-        1. This is what the Google Calendar looks like when it is embeded directly into a custom web page (such as the Maryland Wing website)
+        1. The Google Calendar is automatically populated by the EvMPlus site and contains identical event information.
+        2. This is what the Google Calendar looks like when it is embeded directly into a custom web page (such as the Maryland Wing website)
             * ![Calendar Embed](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_c_CalendarEmbed.png)
 
-        2. This is what the Google Calendar looks like when it is embeded into a SiteViz NHQ sponsored website (available to all CAP units for free)
+        3. This is what the Google Calendar looks like when it is embeded into a SiteViz NHQ sponsored website (available to all CAP units for free)
             * ![SiteViz Embed](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_d_CalendarSiteViz.png)
 
 2. View public event information
