@@ -4,13 +4,13 @@
     * ![Sign In](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
 
 3. Read the Terms and conditions by clicking on the word "here" as circled below.
-        * ![Terms and Conditions](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_c_TnC.png)
+    * ![Terms and Conditions](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_c_TnC.png)
 
 4. Read the Privacy Policy by clicking on the words "this page" as circled below.
-        * ![Privacy Policy](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_d_PP.png)
+    * ![Privacy Policy](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_d_PP.png)
 
 5. Next, click on the words "Create one here" as circled below go to the Create Account page and start the process of creating an account.
-        * ![Create Account](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_e_CreateAccount.png)
+    * ![Create Account](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_e_CreateAccount.png)
 
 6. On the Create Account page, enter your 6-digit CAP ID number in the "CAP ID number" text box.  Enter a valid email address in the "Email Address" text box.  
     1. Valid email addresses are those that are present in the eServices data for the ID number entered.  
