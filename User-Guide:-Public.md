@@ -42,7 +42,7 @@ Information on the calendar which is publicly available includes event arrangeme
         1. This view is presented from an embedded Google calendar.
         2. To display this event information, browse to an embedded Google calendar and click on an event.  
             1. Use the scroll bar as required to view all available details.
-            2. Click on the <span style="color:blue">(map)</span> link at the top of the pop-up window to view the event location on Google Maps.
+            2. Click on the (map) link at the top of the pop-up window to view the event location on Google Maps.
             3. Use the link provided in the Google Calendar details (ie: https://md001.evmplus.org/eventviewer/184/) to open in a web browser and view the EvMPlus event detail page as shown in item d. of the section above.
                 * ![Google Calendar Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_f_EventDetailsEmbed.png)
 
