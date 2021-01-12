@@ -1,0 +1,2 @@
+1. Cadet Staff are cadet members who have been placed in positions of authority and responsibility.  This is assigned in the eServices web site and is inherited by EvMPlus
+1. In addition to all permissions of a Member, Cadet Staff have tailored permission for system access.  For example, flight staff have access to contact information for those members of their flight
