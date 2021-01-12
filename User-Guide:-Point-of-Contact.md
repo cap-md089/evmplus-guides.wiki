@@ -1,0 +1,2 @@
+1. This is a person who has information about a particular event.  A point of contact may be internal to the specific organization (within a unit account) or it may be external to that organization
+1. In addition to all permissions of a Member, Points of Contact have permissions to modify event information for those events for which they have been assigned as a Point of Contact in the system
