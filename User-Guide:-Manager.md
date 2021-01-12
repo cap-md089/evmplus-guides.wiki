@@ -1,0 +1,1 @@
+1. Managers have permissions above that of a Member
