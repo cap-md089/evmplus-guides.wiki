@@ -5,7 +5,7 @@ Information on the calendar which is publicly available includes event arrangeme
     1. Event manager website presentation
         1. This view is presented directly from the event manager website and is always available regardless of other configuration options
         2. The main presentation is a monthly view.  To view the monthly calendar, follow these steps:
-            1. Browse to https://md.evmplus.org
+            1. Browse to <a href="https://md.evmplus.org/" target="_blank">https://md.evmplus.org</a>
                 * ![Main Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_a_Main.png)
 
             2. Click on the "Calendar" tab.  Events are color-coded to indicate their status:
