@@ -22,7 +22,7 @@ Information on the calendar which is publicly available includes event arrangeme
 2. View public event information
     1. Event manager website event detail presentation
         1. This view is presented directly from the event manager website and is always available regardless of other configuration options
-        2. The main presentation is a monthly view.  To view event details, follow these steps:
+        2. To view event details, follow these steps:
             1. Browse to https://md.evmplus.org
             2. Click on the "Calendar" tab.  
                 * ![EvMPlus Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_a_Main.png)
