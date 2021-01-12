@@ -9,13 +9,13 @@
 5. Next, click on the words "Create one here" as circled below go to the Create Account page and start the process of creating an account.
     * ![Create Account](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_e_CreateAccount.png)
 6. On the Create Account page, enter your 6-digit CAP ID number in the "CAP ID number" text box.  Enter a valid email address in the "Email Address" text box.  Valid email addresses are those that are present in the eServices data for the ID number entered.  
-    a. eServices information is imported into EVMPlus every evening.
-    b. If the EvMPlus site is unable to verify your credentials, please go to eServices and verify the email address contained there.
-    c. If your email address was changed in eServices today, you may have to wait until the next day to move forward with the account creation process.
+    1. eServices information is imported into EVMPlus every evening.
+    2. If the EvMPlus site is unable to verify your credentials, please go to eServices and verify the email address contained there.
+    3. If your email address was changed in eServices today, you may have to wait until the next day to move forward with the account creation process.
         * ![Create Account](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_f_CreateAccount.png)
 7. Within minutes you will receive an email similar to the one depicted below.  
-    a. If you haven't received the email within 5 minutes, please check the spam folder in your email program.  
-    b. If the email is still unlocated, please contact EvMPlus Support at [support@evmplus.org](mailto:support@evmplus.org).
+    1. If you haven't received the email within 5 minutes, please check the spam folder in your email program.  
+    2. If the email is still unlocated, please contact EvMPlus Support at [support@evmplus.org](mailto:support@evmplus.org).
 8. In the email received, click on the "Confirm account creation" link as depicted below.  
     * ![Create Account](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_g_AccountEmail.png)
 9. You will be prompted to establish your login credentials.  Passwords must be at least 11 characters in length and conform to the complexity requirements described on the page (circled in the image below).
