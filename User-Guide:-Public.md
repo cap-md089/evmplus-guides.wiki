@@ -26,15 +26,15 @@ Information on the calendar which is publicly available includes event arrangeme
             1. Browse to https://md.evmplus.org
             2. Click on the "Calendar" tab.  
                 * ![EvMPlus Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_a_Main.png)
-            3. Click on a color coded event name in the monthly view
+            3. Click on a color coded event name in the monthly view.
                 * ![EvMPlus Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_b_CalendarView.png)
-            4. View event details like the example below
+            4. Event details will be displayed in a dedicated page like the example below.
                 * ![EvMPlus Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_e_EventDetails.png)
     2. Google calendar event detail presentation
         1. This view is presented from an embedded Google calendar.
-        1. To display this event information, browse to an embedded Google calendar and click on an event.  
+        2. To display this event information, browse to an embedded Google calendar and click on an event.  
             1. Use the scroll bar as required to view all available details.
-            2. Click on the "map" link to view the event location on Google Maps.
-            3. Use the provided link to view the EvMPlus event detail page as shown in section immediately above.
+            2. Click on the "map" link at the top of the pop-up window to view the event location on Google Maps.
+            3. Use the link provided in the Google Calendar details (ie: https://md001.evmplus.org/eventviewer/184/) to open in a web browser and view the EvMPlus event detail page as shown in section 2. i. 2. 4 above.
                 * ![Google Calendar Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_f_EventDetailsEmbed.png)
 
