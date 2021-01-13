@@ -10,13 +10,15 @@ The public calendar is viewable from multiple locations, depending on the config
         1. Browse to a unit page (ie: https://md.evmplus.org or https://stmarys.evmplus.org)
             * ![Main Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_a_Main.png)
 
-        2. Click on the "Calendar" tab.  Events are color-coded to indicate their status:
+        2. Click on the "Calendar" tab.  
+                * ![Calendar View](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_b_CalendarView.png)
+
+        3. Events are color-coded to indicate their status:
             1. Teal = Tentative ![Tentative Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_c_TentativeEvent.png)
             2. Dark Blue = Confirmed or Complete ![Confirmed Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_d_ConfirmedEvent.png)
             3. Light Blue = Information Only ![Informational Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_e_InformationalEvent.png)
             4. Red = Cancelled ![Cancelled Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_f_CancelledEvent.png)
             5. Green = Team Event ![Team Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_g_TeamEvent.png)
-                * ![Calendar View](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_b_CalendarView.png)
 
 2. External website Google Calendar presentation
     1. The Google Calendar is automatically populated by the EvMPlus site and contains identical event information.
