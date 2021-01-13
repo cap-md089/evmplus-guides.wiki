@@ -1,4 +1,4 @@
-## Establishing an EvMPlus account
+# Establishing an EvMPlus account
 1. Browse to a unit page (ie: https://md.evmplus.org or https://stmarys.evmplus.org)
 2. Click on "Sign In" as shown below
     * ![Sign In](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
@@ -31,7 +31,7 @@
         * ![Create Account](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_h_FinishAccount.png)
 
 
-## <a name="recovering-login-credentials"></a>Recovering login credentials
+# <a name="recovering-login-credentials"></a>Recovering login credentials
 1. If you don't recall your login credentials, you may recover them by browsing to the main page and clicking the "Sign in" link.  
         * ![Sign In](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
 
