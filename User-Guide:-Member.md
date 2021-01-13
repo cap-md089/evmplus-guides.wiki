@@ -50,6 +50,7 @@ Members have permissions to view information and sign up for events when signed 
     7. Striped Light Green = Draft Team Event [^1] ![Draft Team Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_f_DraftTeamEvent.png)
 
 [^1]: Draft Events are only displayed on the EvMPlus calendar, and only displayed to those with the following conditions:
+
     * eServices Duty Position OPS (displays all draft events)
     * eServices Duty Position CC
     * POC for that event (displays only that draft event)
