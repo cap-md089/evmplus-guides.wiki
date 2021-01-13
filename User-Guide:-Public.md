@@ -1,7 +1,8 @@
+# EvMPlus Public Features
 Information on the calendar which is publicly available includes event arrangement, event timing, logistics information, and Point of Contact name(s).  
 
 
-1. View public calendar.  The public calendar is viewable from multiple locations, depending on the configuration.  The examples below indicate possible locations which may be available for use
+## View public calendar.  The public calendar is viewable from multiple locations, depending on the configuration.  The examples below indicate possible locations which may be available for use
     1. Event manager website presentation
         1. This view is presented directly from the event manager website and is always available regardless of other configuration options
         2. The main presentation is a monthly view.  To view the monthly calendar, follow these steps:
@@ -24,7 +25,7 @@ Information on the calendar which is publicly available includes event arrangeme
         3. This is what the Google Calendar looks like when it is embeded into a SiteViz NHQ sponsored website (available to all CAP units for free)
             * ![SiteViz Embed](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_d_CalendarSiteViz.png)
 
-2. View public event information
+## View public event information
     1. Event manager website event detail presentation
         1. This view is presented directly from the event manager website and is always available regardless of other configuration options
         2. To view event details, follow these steps:
