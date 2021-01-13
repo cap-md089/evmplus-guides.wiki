@@ -31,10 +31,13 @@
         * ![Create Account](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_h_FinishAccount.png)
 
 
-## Recovering login credentials
+## <a name="recover"></a>Recovering login credentials
 1. If you don't recall your login credentials, you may recover them by browsing to the main page and clicking the "Sign in" link.  
         * ![Sign In](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
 
 2. On the sign in page click on "Request it here" to retrieve your username, or "Reset your password" to establish a new password.  
 3. Provide the requested information and an email will be sent to your eServices email address containing your username or a link to reset your password.
         * ![Create Account](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_i_RecoverCredentials.png)
+
+4. If the username and password does not correctly following these steps, contact support@evmplus.org
+
