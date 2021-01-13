@@ -9,7 +9,7 @@
     2. On the sign in page, enter your Username and Password, check the "I'm not a robot" reCAPTCHA checkbox, and click the "SIGN IN" button
         * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
 
-    3. If your login is rejected, browse to the [Recovering login credentials](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account#recover) page for instructions
+    3. If your login is rejected, browse to the [Recovering login credentials](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account#recovering-login-credentials) page for instructions
 
 2. View Cadet Promotion Information
 3. View member content calendar
