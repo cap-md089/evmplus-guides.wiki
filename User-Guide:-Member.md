@@ -7,11 +7,18 @@
         * ![Sign In](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
 
     2. On the sign in page, enter your Username and Password, check the "I'm not a robot" reCAPTCHA checkbox, and click the "SIGN IN" button
-        * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
+        * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_b_SignInPage.png)
 
     3. If your login is rejected, browse to the [Recovering login credentials](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account#recovering-login-credentials) page for instructions
 
 2. View Cadet Promotion Information
+    1. Sign in.
+    2. Cadets only will be presented with promotion requirements specific to their eServices promotion data entries.
+        * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_b_PromotionRequirements.png)
+
+    3. Each cadet's presentation includes lots of helpful information to inform them of what they need to do to promote.
+        * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_c_PromotionRequirements.png)
+
 3. View member content calendar
 4. View event member content information
 5. Sign up for event
