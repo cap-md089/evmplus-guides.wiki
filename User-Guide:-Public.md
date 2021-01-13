@@ -11,11 +11,11 @@ The public calendar is viewable from multiple locations, depending on the config
             * ![Main Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_a_Main.png)
 
         2. Click on the "Calendar" tab.  Events are color-coded to indicate their status:
-            1. Teal = Tentative
-            2. Dark Blue = Confirmed or Complete
-            3. Light Blue = Information Only
-            4. Red = Cancelled
-            5. Green = Team Event
+            1. Teal = Tentative ![Tentative Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_c_TentativeEvent.png)
+            2. Dark Blue = Confirmed or Complete ![Confirmed Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_d_ConfirmedEvent.png)
+            3. Light Blue = Information Only ![Informational Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_e_InformationalEvent.png)
+            4. Red = Cancelled ![Cancelled Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_f_CancelledEvent.png)
+            5. Green = Team Event ![Team Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_g_TeamEvent.png)
                 * ![Calendar View](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_b_CalendarView.png)
 
 2. External website Google Calendar presentation
