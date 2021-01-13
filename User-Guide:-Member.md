@@ -42,12 +42,17 @@ Members have permissions to view information and sign up for events when signed 
 
 3. Events are color-coded to indicate their status.
     1. Teal = Tentative ![Tentative Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_c_TentativeEvent.png)
-    2. Dark Blue = Confirmed or Complete
-    3. Light Blue = Information Only
-    4. Red = Cancelled
-    5. Green = Team Event
-    6. Striped Dark Green = Draft Event [^1]
-    7. Striped Light Green = Draft Team Event [^2]
+    2. Dark Blue = Confirmed or Complete ![Confirmed Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_d_ConfirmedEvent.png)
+    3. Light Blue = Information Only ![Informational Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_e_InformationalEvent.png)
+    4. Red = Cancelled ![Cancelled Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_f_CancelledEvent.png)
+    5. Green = Team Event ![Team Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_g_TeamEvent.png)
+    6. Striped Dark Green = Draft Event [^1] ![Draft Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_e_DraftEvent.png)
+    7. Striped Light Green = Draft Team Event [^1] ![Draft Team Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_f_DraftTeamEvent.png)
+
+[^1]: Draft Events are only displayed on the EvMPlus calendar, and only displayed to those with the following conditions:
+    * eServices Duty Position OPS (displays all draft events)
+    * eServices Duty Position CC
+    * POC for that event (displays only that draft event)
 
 ## View member content event information
 1. Sign in.
