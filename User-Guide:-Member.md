@@ -54,6 +54,14 @@ Members have permissions to view information and sign up for events when signed 
     * eServices Duty Position OPS (displays all draft events)
     * eServices Duty Position CC
     * POC for that event (displays only that draft event)
+    * The following duty positions can view draft events
+        * Operations Officer
+        * Activities Officer
+        * Squadron Activities Officer
+        * Cadet Operations Officer
+        * Cadet Operations NCO
+        * Cadet Activities Officer
+        * Cadet Activities NCO
 
 ## View member content event information
 1. Sign in.
