@@ -31,7 +31,7 @@
         * ![Create Account](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_h_FinishAccount.png)
 
 
-## <a name="recover"></a>Recovering login credentials
+## <a name="recovering-login-credentials"></a>Recovering login credentials
 1. If you don't recall your login credentials, you may recover them by browsing to the main page and clicking the "Sign in" link.  
         * ![Sign In](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
 
