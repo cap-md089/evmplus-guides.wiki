@@ -7,19 +7,19 @@ Members have permissions to view information and sign up for events when signed 
 * [Sign In](#sign-in)
 * [View Cadet promotion information](#view-cadet-promotion-information)
 * [View member content calendar](#view-member-content-calendar)
-* [View event member content information](view-event-member-content-information)
-* [Sign up for event](sign-up-for-event)
-* Modify sign up information
-* Download form as indicated in event information
-* View Notifications
-* View event list
-* View attendance
-* Configure Multi-Factor Authentication
-* Select email addresses
-* Indicate absence
+* [View event member content information](#view-event-member-content-information)
+* [Sign up for event](#sign-up-for-event)
+* [Modify sign up information](#modify-sign-up-information)
+* [Download form as indicated in event information](#download-form-as-indicated-in-event-information)
+* [View Notifications](#view-notifications)
+* [View event list](#view-event-list)
+* [View attendance](#view-attendance)
+* [Configure Multi-Factor authentication](#configure-multi-factor-authentication)
+* [Select email addresses](#Select email addresses)
+* [Indicate absence](#indicate-absence)
 
 
-## Sign In
+## Sign in
 1. Browse to a unit page (ie: https://md.evmplus.org or https://stmarys.evmplus.org) and click on "Sign in"
     * ![Sign In](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
 
@@ -28,7 +28,7 @@ Members have permissions to view information and sign up for events when signed 
 
 3. If your login is rejected, browse to the [Recovering login credentials](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account#recovering-login-credentials) page for instructions
 
-## View Cadet Promotion Information
+## View Cadet promotion information
 1. Sign in.
 2. Cadets only will be presented with promotion requirements specific to their eServices promotion data entries.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_b_PromotionRequirements.png)
@@ -41,9 +41,9 @@ Members have permissions to view information and sign up for events when signed 
 ## Sign up for event
 ## Modify sign up information
 ## Download form as indicated in event information
-## View Notifications
+## View notifications
 ## View event list
 ## View attendance
-## Configure Multi-Factor Authentication
+## Configure multi-factor authentication
 ## Select email addresses
 ## Indicate absence
