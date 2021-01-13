@@ -14,7 +14,6 @@ Members have permissions to view information and sign up for events when signed 
 * [View Notifications](#view-notifications)
 * [View event list](#view-event-list)
 * [View attendance](#view-attendance)
-* [Configure Multi-Factor authentication](#configure-multi-factor-authentication)
 * [Select email addresses](#select-email-addresses)
 * [Indicate absence](#indicate-absence)
 
@@ -37,13 +36,42 @@ Members have permissions to view information and sign up for events when signed 
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_c_PromotionRequirements.png)
 
 ## View member content calendar
-## View event member content information
+1. Sign in.
+2. Click on the "Calendar" tab.
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_d_CalendarMemberView.png)
+
+3. Events are color-coded to indicate their status.
+    1. Teal = Tentative ![Tentative Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_c_TentativeEvent.png)
+    2. Dark Blue = Confirmed or Complete
+    3. Light Blue = Information Only
+    4. Red = Cancelled
+    5. Green = Team Event
+    6. Striped Dark Green = Draft Event [^1]
+    7. Striped Light Green = Draft Team Event [^2]
+
+## View member content event information
+1. Sign in.
+
 ## Sign up for event
+1. Sign in.
+
 ## Modify sign up information
+1. Sign in.
+
 ## Download form as indicated in event information
+1. Sign in.
+
 ## View notifications
+1. Sign in.
+
 ## View event list
+1. Sign in.
+
 ## View attendance
-## Configure multi-factor authentication
+1. Sign in.
+
 ## Select email addresses
+1. Sign in.
+
 ## Indicate absence
+1. Sign in.
