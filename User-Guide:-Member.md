@@ -15,7 +15,7 @@ Members have permissions to view information and sign up for events when signed 
 * [View event list](#view-event-list)
 * [View attendance](#view-attendance)
 * [Configure Multi-Factor authentication](#configure-multi-factor-authentication)
-* [Select email addresses](#Select email addresses)
+* [Select email addresses](#select-email-addresses)
 * [Indicate absence](#indicate-absence)
 
 
