@@ -28,14 +28,16 @@ Members have permissions to view information and sign up for events when signed 
 3. If your login is rejected, browse to the [Recovering login credentials](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account#recovering-login-credentials) page for instructions
 
 ## View Cadet promotion information
+### Cadets are provided with specific information on their home page to facilitate their progression through the CAP leadership program.  This is not displayed for senior members.
 1. Sign in.
-2. Cadets only will be presented with promotion requirements specific to their eServices promotion data entries.
+2. Cadets only will be presented with promotion requirements.  This presentation is dynamically generated based on eServices data for the cadet signed in.  
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_b_PromotionRequirements.png)
 
-3. Each cadet's presentation includes lots of helpful information to inform them of what they need to do to promote.
+3. Each cadet's presentation includes lots of helpful information to inform them of what they need to do to promote, including links to resources specific to the cadet's current achievement.  If a cadet has completed a promotion requirement (as documented in eServices) it is reflected in this presentation.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_c_PromotionRequirements.png)
 
 ## View member content calendar
+### Authenticated members are potentially presented with additional events on the EvMPlus calendar, if they are assigned specific eServices duty position(s) or they are assigned certain EvMPlus permission level(s) as indicated below.
 1. Sign in.
 2. Click on the "Calendar" tab.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_d_CalendarMemberView.png)
@@ -46,15 +48,12 @@ Members have permissions to view information and sign up for events when signed 
     3. Light Blue = Information Only ![Informational Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_e_InformationalEvent.png)
     4. Red = Cancelled ![Cancelled Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_f_CancelledEvent.png)
     5. Green = Team Event ![Team Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_g_TeamEvent.png)
-    6. Striped Dark Green = Draft Event [^1] ![Draft Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_e_DraftEvent.png)
-    7. Striped Light Green = Draft Team Event [^1] ![Draft Team Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_f_DraftTeamEvent.png)
+    6. Striped Dark Green = Draft Event [Note 1] ![Draft Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_e_DraftEvent.png)
+    7. Striped Light Green = Draft Team Event [Note 1] ![Draft Team Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_f_DraftTeamEvent.png)
 
-[^1]: Draft Events are only displayed on the EvMPlus calendar, and only displayed to those with the following conditions:
+[Note 1]: Draft Events are only displayed on the EvMPlus calendar (not on the Google calendar), and only displayed when the member is signed in and one of the following conditions is met:
 
-    * eServices Duty Position OPS (displays all draft events)
-    * eServices Duty Position CC
-    * POC for that event (displays only that draft event)
-    * The following duty positions can view draft events
+    * Member is assigned one of the following duty positions in eServices (all draft events are displayed)
         * Operations Officer
         * Activities Officer
         * Squadron Activities Officer
@@ -62,6 +61,10 @@ Members have permissions to view information and sign up for events when signed 
         * Cadet Operations NCO
         * Cadet Activities Officer
         * Cadet Activities NCO
+    * Permission level set to manager or admin (all draft events are displayed)
+    * Custom permission level for manage events is set to "Full" (all draft events are displayed)
+    * Custom permission level for manage events is set to "Add draft events" (only draft events created by the member signed in are displayed)
+    * POC for a specific event (displays only that draft event, not all draft events)
 
 ## View member content event information
 1. Sign in.
