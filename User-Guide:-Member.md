@@ -75,7 +75,7 @@ Members have permissions to view information and sign up for events when signed 
 * Member only comments
 * Point of Contact email and phone
 * One-click sign-up
-* Member Sign-ups
+* Member (Attendance) Sign-ups
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h_SignedIn.png)
 
 ## Sign up for event
