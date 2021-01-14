@@ -52,7 +52,7 @@ Members have permissions to view information and sign up for events when signed 
     7. Striped Light Green = Draft Team Event [Note 1] ![Draft Team Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_f_DraftTeamEvent.png)
 
 [Note 1]: Draft Events are only displayed on the EvMPlus calendar (not on the Google calendar), and only displayed when the member is signed in and one of the following conditions is met:
-
+* Conditions:
     * Member is assigned one of the following duty positions in eServices (all draft events are displayed)
         * Operations Officer
         * Activities Officer
@@ -61,10 +61,10 @@ Members have permissions to view information and sign up for events when signed 
         * Cadet Operations NCO
         * Cadet Activities Officer
         * Cadet Activities NCO
-    * Permission level set to manager or admin (all draft events are displayed)
-    * Custom permission level for manage events is set to "Full" (all draft events are displayed)
-    * Custom permission level for manage events is set to "Add draft events" (only draft events created by the member signed in are displayed)
-    * POC for a specific event (displays only that draft event, not all draft events)
+    * Permission level for the signed in member is set to manager or admin (all draft events are displayed)
+    * Custom permission level for the signed in member for manage events is set to "Full" (all draft events are displayed)
+    * Custom permission level for the signed in member for manage events is set to "Add draft events" (only draft events created by the member signed in are displayed)
+    * The signed in member is assigned as a POC for a specific event (displays only that draft event, not all draft events)
 
 ## View member content event information
 1. Sign in.
