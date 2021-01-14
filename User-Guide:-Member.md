@@ -71,7 +71,7 @@ Members have permissions to view information and sign up for events when signed 
 1. Public information for an event is displayed as shown below:
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_g_SignedOut.png)
 
-2. Sign in to view additional information as shown below: (not all elements are presented for all events, based on event item content)
+2. That same event is displayed below, but with a member signed in.  Additional information is highlighted below: (not all elements are presented for all events, based on event item content)
 * Member only comments
 * Point of Contact email and phone
 * One-click sign-up
