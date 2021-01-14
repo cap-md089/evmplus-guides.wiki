@@ -67,9 +67,19 @@ Members have permissions to view information and sign up for events when signed 
     * The signed in member is assigned as a POC for a specific event (displays only that draft event, not all draft events)
 
 ## View member content event information
-1. Sign in.
+### There are several sections of event information that are not displayed to the public but which are displayed to authenticated members (signed in).
+1. Public information for an event is displayed as shown below:
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_g_SignedOut.png)
+
+2. Sign in to view additional information as shown below: (not all elements are presented for all events, based on event item content)
+* Member only comments
+* Point of Contact email and phone
+* One-click sign-up
+* Member Sign-ups
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_g_SignedIn.png)
 
 ## Sign up for event
+### When signed in, members may easily indicate their intent to participate (or to not participate) in an event by simply clicking the "SIGN UP" button.  Grade, Name, CAPID, Contact information, Unit, Unit Commander, and other eServices information is already present in the event manager and made available to event organizers without having to reenter it for every event.
 1. Sign in.
 
 ## Modify sign up information
