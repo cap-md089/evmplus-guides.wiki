@@ -76,7 +76,7 @@ Members have permissions to view information and sign up for events when signed 
 * Point of Contact email and phone
 * One-click sign-up
 * Member Sign-ups
-    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_g_SignedIn.png)
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h_SignedIn.png)
 
 ## Sign up for event
 ### When signed in, members may easily indicate their intent to participate (or to not participate) in an event by simply clicking the "SIGN UP" button.  Grade, Name, CAPID, Contact information, Unit, Unit Commander, and other eServices information is already present in the event manager and made available to event organizers without having to reenter it for every event.
