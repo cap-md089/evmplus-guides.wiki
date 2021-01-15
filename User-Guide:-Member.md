@@ -19,7 +19,7 @@ Members have permissions to view information and sign up for events when signed 
 
 
 ## Sign in
-### Much of the dynamic site content is specific to particular roles, permissions, or individual achievements.  To access that content a member must have an EvMPlus account (click [here](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account#establishing-an-evmplus-account) for instructions on establishing an account) and be signed into the website.
+### Much of the dynamic site content is specific to particular roles, permissions, or individual achievements.  To access that content a member must have an EvMPlus account (click [here](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account) for instructions on establishing an account) and be signed into the website.
 1. Browse to a unit page (ie: https://md.evmplus.org or https://stmarys.evmplus.org) and click on "Sign in"
     * ![Sign In](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
 
