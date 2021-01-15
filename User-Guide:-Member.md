@@ -26,7 +26,7 @@ Members have permissions to view information and sign up for events when signed 
 2. On the sign in page, enter your Username and Password, check the "I'm not a robot" reCAPTCHA checkbox, and click the "SIGN IN" button
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_a_SignInPage.png)
 
-3. If your login is rejected, browse to the [Recovering login credentials](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account#recovering-login-credentials) page for instructions
+3. If your login is rejected, browse to the [Recovering login credentials](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account#recovering-login-credentials) page for instructions.
 
 ## View Cadet promotion information
 ### Cadets are provided with specific information on their home page to facilitate their progression through the CAP leadership program.  This content is not displayed for senior members.
