@@ -98,6 +98,7 @@ Members have permissions to view information and sign up for events when signed 
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_j_UpdateInformation.png)
 
 ## Download form as indicated in event information
+### Some events require forms or paperwork in order to participate.  Those items may be indicated for each individual event and some of them have links associated with them in EvMPlus.  Some forms (such as CAPF 60-80) are automatically filled with pertinent event and possibly member information.
 1. Sign in.
 2. Browse to the event of interest using the unit EvMPlus calendar page or a link sent via email or other message.  
 3. If form link present, click on form name.  Example presented below:
