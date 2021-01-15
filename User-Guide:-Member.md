@@ -19,6 +19,7 @@ Members have permissions to view information and sign up for events when signed 
 
 
 ## Sign in
+### Much of the dynamic site content is specific to particular roles, permissions, or individual achievements.  To access that content a member must have an EvMPlus account (click [here](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account#establishing-an-evmplus-account) for instructions on establishing an account) and be signed into the website.
 1. Browse to a unit page (ie: https://md.evmplus.org or https://stmarys.evmplus.org) and click on "Sign in"
     * ![Sign In](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
 
@@ -28,7 +29,7 @@ Members have permissions to view information and sign up for events when signed 
 3. If your login is rejected, browse to the [Recovering login credentials](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account#recovering-login-credentials) page for instructions
 
 ## View Cadet promotion information
-### Cadets are provided with specific information on their home page to facilitate their progression through the CAP leadership program.  This is not displayed for senior members.
+### Cadets are provided with specific information on their home page to facilitate their progression through the CAP leadership program.  This content is not displayed for senior members.
 1. Sign in.
 2. Cadets only will be presented with promotion requirements.  This presentation is dynamically generated based on eServices data for the cadet signed in.  
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_b_PromotionRequirements.png)
