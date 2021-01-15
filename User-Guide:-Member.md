@@ -89,10 +89,22 @@ Members have permissions to view information and sign up for events when signed 
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_i_SignedIn.png)
 
 ## Modify sign up information
+### Situations change which may necessitate a change of plan regarding intended participation in an event.  Indicating this change in EvMPlus is an easy process outlined below.
 1. Sign in.
+2. Browse to the event of interest using the unit EvMPlus calendar page or a link sent via email or other message.  
+3. Type in any amplifying information in the Comments text box.
+4. Update attendance status if desired
+5. Click "UPDATE INFORMATION"
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_j_UpdateInformation.png)
 
 ## Download form as indicated in event information
 1. Sign in.
+2. Browse to the event of interest using the unit EvMPlus calendar page or a link sent via email or other message.  
+3. If form link present, click on form name.  Example presented below:
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_k_RequiredForms.png)
+
+4. Sample auto-filled CAPF 60-80 is presented here:
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_l_CAPF6080.png)
 
 ## View notifications
 1. Sign in.
