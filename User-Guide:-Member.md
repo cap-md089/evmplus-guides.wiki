@@ -82,6 +82,11 @@ Members have permissions to view information and sign up for events when signed 
 ## Sign up for event
 ### When signed in, members may easily indicate their intent to participate (or to not participate) in an event by simply clicking the "SIGN UP" button.  Grade, Name, CAPID, Contact information, Unit, Unit Commander, and other eServices information is already present in the event manager and made available to event organizers without having to reenter it for every event.
 1. Sign in.
+2. Browse to the event of interest using the unit EvMPlus calendar page or a link sent via email or other message.  
+3. Type in any amplifying information in the Comments text box.
+4. Click "SIGN UP".
+5. That's it!!  You're registered for an event.
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_i_SignedIn.png)
 
 ## Modify sign up information
 1. Sign in.
