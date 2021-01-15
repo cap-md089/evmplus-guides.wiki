@@ -108,16 +108,23 @@ Members have permissions to view information and sign up for events when signed 
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_l_CAPF6080.png)
 
 ## View notifications
+### Notifications allow for system event information to be available to members.  They are viewable in the upper left corner of the every EvMPlus page.
 1. Sign in.
+2. Click on Unread Notifications.
+3. Notifications are displayed.
 
 ## View event list
+### The event list is a view which presents all events in a tabular format
 1. Sign in.
 
 ## View attendance
+### Member attendance can be recorded in EvMPlus and then reports may be generated based on the attendance data contained.
 1. Sign in.
 
 ## Select email addresses
+### This allows members to look up other member email addresses similar to eServices but with many more filter and view options.  Once members are selected, all applicable email addresses may be copied from the window at the bottom of the page.
 1. Sign in.
 
 ## Indicate absence
+### This function allows 
 1. Sign in.
