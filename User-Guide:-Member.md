@@ -11,7 +11,6 @@ Members have permissions to view information and sign up for events when signed 
 * [Sign up for event](#sign-up-for-event)
 * [Modify sign up information](#modify-sign-up-information)
 * [Download form as indicated in event information](#download-form-as-indicated-in-event-information)
-* [View Notifications](#view-notifications)
 * [View event list](#view-event-list)
 * [View attendance](#view-attendance)
 * [Select email addresses](#select-email-addresses)
@@ -106,12 +105,6 @@ Members have permissions to view information and sign up for events when signed 
 
 4. Sample auto-filled CAPF 60-80 is presented here:
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_l_CAPF6080.png)
-
-## View notifications
-### Notifications allow for system event information to be available to members.  They are viewable in the upper left corner of the every EvMPlus page.
-1. Sign in.
-2. Click on Unread Notifications.
-3. Notifications are displayed.
 
 ## View event list
 ### The event list is a view which presents all events in a tabular format with links to view the event.
