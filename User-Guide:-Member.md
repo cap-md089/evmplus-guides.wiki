@@ -39,7 +39,7 @@ Members have permissions to view information and sign up for events when signed 
 ## View member content calendar
 ### Authenticated members are potentially presented with additional events on the EvMPlus calendar, if they are assigned specific eServices duty position(s) or they are assigned certain EvMPlus permission level(s) as indicated below.
 1. Sign in.
-2. Click on the "Calendar" tab.
+2. Click on the "CALENDAR" tab.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_d_CalendarMemberView.png)
 
 3. Events are color-coded to indicate their status.
@@ -109,7 +109,11 @@ Members have permissions to view information and sign up for events when signed 
 ## View event list
 ### The event list is a view which presents all events in a tabular format with links to view the event.
 1. Sign in.
-2. 
+2. Click on the "ADMINISTRATION" tab, then click on "Event List".
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_m_AdminPage.png)
+
+3. The Event List page is shown below.
+
 
 ## View attendance
 ### Member attendance can be recorded in EvMPlus and then reports may be generated based on the attendance data contained.
