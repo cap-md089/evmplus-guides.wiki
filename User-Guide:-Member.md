@@ -114,8 +114,9 @@ Members have permissions to view information and sign up for events when signed 
 3. Notifications are displayed.
 
 ## View event list
-### The event list is a view which presents all events in a tabular format
+### The event list is a view which presents all events in a tabular format with links to view the event.
 1. Sign in.
+2. 
 
 ## View attendance
 ### Member attendance can be recorded in EvMPlus and then reports may be generated based on the attendance data contained.
