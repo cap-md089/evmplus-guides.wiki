@@ -121,7 +121,7 @@ Members have permissions to view information and sign up for events when signed 
 2. Click on the "ADMINISTRATION" tab, then click on "View Attendance".
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_p_AdminViewAttendance.png)
 
-3. The View Attendance page is displayed below.  The initial view displays all attendance records for a member.  A date range filter may be applied to provide information on a particular date range of interest (for example, a calendar year or award period).  Table information may be copied and pasted into a spreadsheet for further calculations.  A link to view event details is provided for each event listed.
+3. The member View Attendance page is displayed below.  The initial view displays all attendance records for a member.  A date range filter may be applied to provide information on a particular date range of interest (for example, a calendar year or award period).  Table information may be copied and pasted into a spreadsheet for further calculations.  A link to view event details is provided for each event listed.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_q_ViewAttendance.png)
 
 ## Manage duty positions
@@ -134,7 +134,7 @@ Members have permissions to view information and sign up for events when signed 
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_s_DutyPositions.png)
 
 ## Indicate absence
-### This function allows members to indicate 
+### This function allows members to indicate any periods where they are unavailable for CAP duties.
 1. Sign in.
 2. Click on the "ADMINISTRATION" tab, select the date of your planned return, add any amplifying information in the text box, and click the "SUBMIT" button.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_t_Absent.png)
