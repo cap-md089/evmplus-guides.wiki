@@ -121,11 +121,20 @@ Members have permissions to view information and sign up for events when signed 
 2. Click on the "ADMINISTRATION" tab, then click on "View Attendance".
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_p_AdminViewAttendance.png)
 
+3. The View Attendance page is displayed below.  The initial view displays all attendance records for a member.  A date range filter may be applied to provide information on a particular date range of interest (for example, a calendar year or award period).  Table information may be copied and pasted into a spreadsheet for further calculations.  A link to view event details is provided for each event listed.
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_q_ViewAttendance.png)
 
 ## Manage duty positions
-### This function allows for any 
+### This function displays any temporary duty positions assigned to the member within the EvMPlus site.  This does not indicate any duty positions assigned via eServices.
 1. Sign in.
+2. Click on the "ADMINISTRATION" tab, then click on "Manage duty positions".
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_r_AdminManageDutyPositions.png)
+
+3. The Manage duty positions page is displayed below.  Temporary duty positions, if any are assigned, are listed here.
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_s_DutyPositions.png)
 
 ## Indicate absence
-### This function allows 
+### This function allows members to indicate 
 1. Sign in.
+2. Click on the "ADMINISTRATION" tab, select the date of your planned return, add any amplifying information in the text box, and click the "SUBMIT" button.
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_t_Absent.png)
