@@ -33,7 +33,7 @@ Members have permissions to view information and sign up for events when signed 
 2. Cadets only will be presented with promotion requirements.  This presentation is dynamically generated based on eServices data for the cadet signed in.  
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_b_PromotionRequirements.png)
 
-3. Each cadet's presentation includes lots of helpful information to inform them of what they need to do to promote, including links to resources specific to the cadet's current achievement.  If a cadet has completed a promotion requirement (as documented in eServices) it is reflected in this presentation.
+3. Each cadet's presentation includes lots of helpful information to inform them of what they need to do to promote, including links to resources specific to the cadet's current achievement.  If a cadet has completed a promotion requirement (as documented in eServices) it is reflected in this presentation.  eServices data are downloaded every evening at approximately midnight EST.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_c_PromotionRequirements.png)
 
 ## View calendar member content
