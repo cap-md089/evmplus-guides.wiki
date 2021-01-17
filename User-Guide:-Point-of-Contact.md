@@ -3,4 +3,5 @@
 * In addition to all permissions of a Member, Points of Contact have permissions to modify event information and view additional event and attendance information for those events for which they have been assigned as a Point of Contact in the system.
 ## Detailed information
 A detailed description of event management options is contained in the briefing located at [this link](https://docs.google.com/presentation/d/1KqpIQ2DS5Za9fWhCACbrn4SjASmSqZd5POjaRwQ3nWQ/edit?usp=sharing).  
-The Event List for a member assigned as Point of Contact for some events is displayed below.
+The Event List for a member assigned as Point of Contact for some events is displayed below, highlighting the additional links that are present for a Point of Contact over a member without elevated permissions.
+![POC Event List View]()
