@@ -8,6 +8,7 @@ Members have permissions to view information and sign up for events when signed 
 * [View Cadet promotion information](#view-cadet-promotion-information)
 * [View calendar member content](#view-calendar-member-content)
 * [View event member content](#view-event-member-content)
+* [Event debrief function](#event-debrief-function)
 * [Sign up for event](#sign-up-for-event)
 * [Modify sign up information](#modify-sign-up-information)
 * [Download form as indicated in event information](#download-form-as-indicated-in-event-information)
@@ -79,11 +80,18 @@ Members have permissions to view information and sign up for events when signed 
 * Member (Attendance) Sign-ups
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h_SignedIn.png)
 
+## Event debrief function
+### Upon completion of an event, EvMPlus enables members to provide feedback to improve future events.
+1. Sign in.
+2. Browse to the event of interest using the unit EvMPlus calendar page or a link sent via email or other message.  
 3. After an event is marked as "Complete" or "Cancelled" a link is displayed to allow for collection of debrief items. 
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h1_DebriefLink.png)
 
 4. Each debrief item visibility may be indicated when submitted.  Items marked as "Managers Only" will only be displayed to designated Points of Contact or those with Manager permission on the site.  Items marked as "All Members" will be displayed to anyone signed into the site.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h2_DebriefPopup.png)
+
+5. Debrief items are displayed to the appropriate audience (all members, or only managers/POCs).
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h3_DebriefDisplay.png)
 
 ## Sign up for event
 ### When signed in, members may easily indicate their intent to participate (or to not participate) in an event by simply clicking the "SIGN UP" button.  Grade, Name, CAPID, Contact information, Unit, Unit Commander, and other eServices information is already present in the event manager and made available to event organizers without having to reenter it for every event.
