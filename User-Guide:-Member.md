@@ -6,8 +6,8 @@ Members have permissions to view information and sign up for events when signed 
 # Quick Links
 * [Sign In](#sign-in)
 * [View Cadet promotion information](#view-cadet-promotion-information)
-* [View member content calendar](#view-member-content-calendar)
-* [View event member content information](#view-event-member-content-information)
+* [View calendar member content](#view-calendar-member-content)
+* [View event member content](#view-event-member-content)
 * [Sign up for event](#sign-up-for-event)
 * [Modify sign up information](#modify-sign-up-information)
 * [Download form as indicated in event information](#download-form-as-indicated-in-event-information)
@@ -36,7 +36,7 @@ Members have permissions to view information and sign up for events when signed 
 3. Each cadet's presentation includes lots of helpful information to inform them of what they need to do to promote, including links to resources specific to the cadet's current achievement.  If a cadet has completed a promotion requirement (as documented in eServices) it is reflected in this presentation.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_c_PromotionRequirements.png)
 
-## View member content calendar
+## View calendar member content
 ### Authenticated members are potentially presented with additional events on the EvMPlus calendar, if they are assigned specific eServices duty position(s) or they are assigned certain EvMPlus permission level(s) as indicated below.
 1. Sign in.
 2. Click on the "CALENDAR" tab.
@@ -66,7 +66,7 @@ Members have permissions to view information and sign up for events when signed 
     * Custom permission level for the signed in member for manage events is set to "Add draft events" (only draft events created by the member signed in are displayed)
     * The signed in member is assigned as a POC for a specific event (displays only that draft event, not all draft events)
 
-## View member content event information
+## View member content event
 ### There are several sections of event information that are not displayed to the public but which are displayed to authenticated members (signed in).
 1. Public information for an event is displayed as shown below:
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_g_SignedOut.png)
