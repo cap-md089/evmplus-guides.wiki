@@ -13,7 +13,7 @@ Members have permissions to view information and sign up for events when signed 
 * [Download form as indicated in event information](#download-form-as-indicated-in-event-information)
 * [View event list](#view-event-list)
 * [View attendance](#view-attendance)
-* [Select email addresses](#select-email-addresses)
+* [Manage duty positions](#manage-duty-positions)
 * [Indicate absence](#indicate-absence)
 
 
@@ -122,8 +122,8 @@ Members have permissions to view information and sign up for events when signed 
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_p_AdminViewAttendance.png)
 
 
-## Select email addresses
-### This allows members to look up other member email addresses similar to eServices but with many more filter and view options.  Once members are selected, all applicable email addresses may be copied from the window at the bottom of the page.
+## Manage duty positions
+### This function allows for any 
 1. Sign in.
 
 ## Indicate absence
