@@ -71,13 +71,19 @@ Members have permissions to view information and sign up for events when signed 
 1. Public information for an event is displayed as shown below:
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_g_SignedOut.png)
 
-2. That same event is displayed below, but with a member signed in.  Additional information is highlighted below: (not all elements are presented for all events, based on event item content)
+2. That same event is displayed below, but with a member signed in.  Additional information is highlighted. (not all elements are presented for all events, based on event item content).  This depicts what is displayed before an event occurs.
 * Submit public or private debrief
 * Member only comments
 * Point of Contact email and phone
 * One-click sign-up
 * Member (Attendance) Sign-ups
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h_SignedIn.png)
+
+3. After an event is marked as "Complete" or "Cancelled" a link is displayed to allow for collection of debrief items. 
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h1_DebriefLink.png)
+
+4. Each debrief item visibility may be indicated when submitted.  Items marked as "Managers Only" will only be displayed to designated Points of Contact or those with Manager permission on the site.  Items marked as "All Members" will be displayed to anyone signed into the site.
+    * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h2_DebriefPopup.png)
 
 ## Sign up for event
 ### When signed in, members may easily indicate their intent to participate (or to not participate) in an event by simply clicking the "SIGN UP" button.  Grade, Name, CAPID, Contact information, Unit, Unit Commander, and other eServices information is already present in the event manager and made available to event organizers without having to reenter it for every event.
