@@ -66,7 +66,7 @@ Members have permissions to view information and sign up for events when signed 
     * Custom permission level for the signed in member for manage events is set to "Add draft events" (only draft events created by the member signed in are displayed)
     * The signed in member is assigned as a POC for a specific event (displays only that draft event, not all draft events)
 
-## View member content event
+## View event member content
 ### There are several sections of event information that are not displayed to the public but which are displayed to authenticated members (signed in).
 1. Public information for an event is displayed as shown below:
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_g_SignedOut.png)
