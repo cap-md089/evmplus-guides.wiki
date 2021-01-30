@@ -37,6 +37,7 @@ Members have permissions to view information and sign up for events when signed 
 
 3. Each cadet's presentation includes lots of helpful information to inform them of what they need to do to promote, including links to resources specific to the cadet's current achievement.  If a cadet has completed a promotion requirement (as documented in eServices) it is reflected in this presentation.  eServices information for all of Maryland Wing is refreshed in EvMPlus every evening at approximately midnight EST.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_c_PromotionRequirements.png)
+#### [Quick Links](#quick-links)
 
 ## View calendar member content
 ### Authenticated members are potentially presented with additional events on the EvMPlus calendar, if they are assigned specific eServices duty position(s) or they are assigned certain EvMPlus permission level(s) as indicated below.
@@ -67,6 +68,7 @@ Members have permissions to view information and sign up for events when signed 
     * Custom permission level for the signed in member for manage events is set to "Full" (all draft events are displayed)
     * Custom permission level for the signed in member for manage events is set to "Add draft events" (only draft events created by the member signed in are displayed)
     * The signed in member is assigned as a POC for a specific event (displays only that draft event, not all draft events)
+#### [Quick Links](#quick-links)
 
 ## View event member content
 ### There are several sections of event information that are not displayed to the public but which are displayed to authenticated members (signed in).
@@ -80,6 +82,7 @@ Members have permissions to view information and sign up for events when signed 
 * One-click sign-up
 * Member (Attendance) Sign-ups
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h_SignedIn.png)
+#### [Quick Links](#quick-links)
 
 ## Event debrief function
 ### Upon completion of an event, EvMPlus enables members to provide feedback to improve future events.
@@ -93,6 +96,7 @@ Members have permissions to view information and sign up for events when signed 
 
 5. Debrief items are displayed to the appropriate audience (all members, or only managers/POCs).
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h3_DebriefDisplay.png)
+#### [Quick Links](#quick-links)
 
 ## Sign up for event
 ### When signed in, members may easily indicate their intent to participate (or to not participate) in an event by simply clicking the "SIGN UP" button.  Grade, Name, CAPID, Contact information, Unit, Unit Commander, and other eServices information is already present in the event manager and made available to event organizers without having to reenter it for every event.
@@ -102,6 +106,7 @@ Members have permissions to view information and sign up for events when signed 
 4. Click "SIGN UP".
 5. That's it!!  You're registered for an event.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_i_SignedIn.png)
+#### [Quick Links](#quick-links)
 
 ## Modify sign up information
 ### Situations change which may necessitate a change of plan regarding intended participation in an event.  Indicating this change in EvMPlus is an easy process outlined below.
@@ -111,6 +116,7 @@ Members have permissions to view information and sign up for events when signed 
 4. Update attendance status if desired
 5. Click "UPDATE INFORMATION"
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_j_UpdateInformation.png)
+#### [Quick Links](#quick-links)
 
 ## Download form as indicated in event information
 ### Some events require forms or paperwork in order to participate.  Those items may be indicated for each individual event and some of them have links associated with them in EvMPlus.  Some forms (such as CAPF 60-80) are automatically filled with pertinent event and possibly member information.
@@ -121,6 +127,7 @@ Members have permissions to view information and sign up for events when signed 
 
 4. Sample auto-filled CAPF 60-80 is presented here:
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_l_CAPF6080.png)
+#### [Quick Links](#quick-links)
 
 ## View event list
 ### The event list is a view which presents all events in a tabular format with links to view the event.
@@ -130,6 +137,7 @@ Members have permissions to view information and sign up for events when signed 
 
 3. The Event List page is shown below.  The event number in the left column is a quick link to view the event details.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_o_EventList.png)
+#### [Quick Links](#quick-links)
 
 ## View attendance
 ### Member attendance can be recorded in EvMPlus and then reports may be generated based on the attendance data contained.
@@ -139,6 +147,7 @@ Members have permissions to view information and sign up for events when signed 
 
 3. The member View Attendance page is displayed below.  The initial view displays all attendance records for a member.  A date range filter may be applied to provide information on a particular date range of interest (for example, a calendar year or award period).  Table information may be copied and pasted into a spreadsheet for further calculations.  A link to view event details is provided for each event listed.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_q_ViewAttendance.png)
+#### [Quick Links](#quick-links)
 
 ## Manage duty positions
 ### This function displays any temporary duty positions assigned to the member within the EvMPlus site.  This does not indicate any duty positions assigned via eServices.
@@ -148,9 +157,11 @@ Members have permissions to view information and sign up for events when signed 
 
 3. The Manage duty positions page is displayed below.  Temporary duty positions, if any are assigned, are listed here.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_s_DutyPositions.png)
+#### [Quick Links](#quick-links)
 
 ## Indicate absence
 ### This function allows members to indicate any periods where they are unavailable for CAP duties.
 1. Sign in.
 2. Click on the "ADMINISTRATION" tab, select the date of your planned return, add any amplifying information in the text box, and click the "SUBMIT" button.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_t_Absent.png)
+#### [Quick Links](#quick-links)
