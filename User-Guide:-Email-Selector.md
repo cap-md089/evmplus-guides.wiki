@@ -8,7 +8,7 @@ The email selector page may be accessed from a team page or, if the member is a 
 
 ## Main View
 The main view of the email selector page is depicted below
-    * ![Team page link](https://github.com/cap-md089/evmplus-guides/blob/master/files/06_a_EmailSelectorPage.png)
+    ![Team page link](https://github.com/cap-md089/evmplus-guides/blob/master/files/06_a_EmailSelectorPage.png)
 
 ## Selecting
 1. Selections may be made by clicking on a member's name in the listbox or by clicking on the buttons at the top of the page.  If there are more members to list than available room in the listbox, a vertical scroll bar will be displayed and the additional members will only be visible if the view is scrolled down
