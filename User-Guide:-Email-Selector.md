@@ -2,7 +2,7 @@
 The email selector page displays email addresses for selected members.  This page includes powerful filter tools and can automatically include cadet parent email addresses so that parents stay informed of any messages sent to their child(ren).
 
 ## Main View
-The email selector page may be accessed from a team page or, if the member is a Senior Member or one of the Cadet Executive Staff (Cadet Commander, Cadet Deputy Commander, Cadet Executive Officer), by clicking on the "Administration" tab at the top of the page.
+The email selector page may be accessed from a team page or, if the member is a Senior Member or one of the Cadet Executive Staff (Cadet Commander, Cadet Deputy Commander, Cadet Executive Officer), by clicking on the "Administration" tab at the top of every EvMPlus webpage, then clicking on the "Email selector" link.
 
 ![Team page link](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_a5_CadetStaffTeamListLink.png)![Administration link](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b1_Administration.png)
 
