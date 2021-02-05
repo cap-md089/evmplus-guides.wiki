@@ -6,6 +6,7 @@ Members have permissions to view information and sign up for events when signed 
 # Quick Links
 * [Sign In](#sign-in)
 * [View Cadet promotion information](#view-cadet-promotion-information)
+* [View Team information](#view-team-information)
 * [View calendar member content](#view-calendar-member-content)
 * [View event member content](#view-event-member-content)
 * [Event debrief function](#event-debrief-function)
@@ -37,6 +38,23 @@ Members have permissions to view information and sign up for events when signed 
 
 3. Each cadet's presentation includes lots of helpful information to inform them of what they need to do to promote, including links to resources specific to the cadet's current achievement.  If a cadet has completed a promotion requirement (as documented in eServices) it is reflected in this presentation.  eServices information for all of Maryland Wing is refreshed in EvMPlus every evening at approximately midnight EST.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_c_PromotionRequirements.png)
+#### [Quick Links](#quick-links)
+
+## View team information
+### Authenticated members may access information about subgroups of the unit, designated as teams.  Team membership for most teams is managed by unit personnel designated as a 'Manager' or 'Administrator'.  The "Cadet Staff" team is automatically populated based on Cadet Duty assignments made in eServices.
+1. Sign in.
+2. Click on 'Team list' in the left hand navigation menu.  
+    * ![Team list link](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_a1_Teamlist.png)
+
+3. The unit team list is displayed.  Each team listing on this page includes the team name hyperlink (highlighted by the red arrow below), the team description, and the number of members of the team.  Click on the team name hyperlink to view details on team membership.
+    * ![Team list page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_a3_CadetStaffTeam.png)
+
+4. Team list details for the Cadet Staff team are displayed in the image below.  This page shows the team title, team description, Senior Member mentor/lead, Cadet lead (if assigned), and the names of the team members.  For the auto-generated Cadet Staff team, Cadet duty positions, as assigned in eServices are also displayed.
+    * ![Cadet Staff team list](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_a4_CadetStaffTeamList.png)
+
+5. Email address information for a team is accessible by clicking the "Team contact info" link.  This will navigate to the email selector page, pre-filtered to only include those members of the team currently being viewed.
+    * ![Team contact info link](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_a5_CadetStaffTeamListLink.png)
+
 #### [Quick Links](#quick-links)
 
 ## View calendar member content
