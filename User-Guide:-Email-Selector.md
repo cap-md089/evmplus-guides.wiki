@@ -11,13 +11,16 @@ The main view of the email selector page is depicted below
     * ![Team page link](https://github.com/cap-md089/evmplus-guides/blob/master/files/06_a_EmailSelectorPage.png)
 
 ## Selecting
-1. Selections may be made by clicking on a member's name in the listbox or by clicking on the buttons at the top of the page
+1. Selections may be made by clicking on a member's name in the listbox or by clicking on the buttons at the top of the page.  If there are more members to list than available room in the listbox, a vertical scroll bar will be displayed and the additional members will only be visible if the view is scrolled down
 2. When highlighted, available email addresses for that member are displayed in the text box at the bottom of the page
     * ![Team page link](https://github.com/cap-md089/evmplus-guides/blob/master/files/06_b_EmailSelectorSimpleFilter.png)
 
 3. Selecting members
     1. Clicking a member's name will toggle on/off the highlight of the member's name
     2. Clicking on one of the three buttons at the top of the page will select or deselect members from the displayed list
+        1. The "SELECT ALL" button selects all of the members available in the member list, regardless of their visibility
+        2. The "SELECT ALL VISIBLE" button selects all of the members presently visible in the member list, but does not select those who are not visible in the member list.  It does not deselect members who were previously selected but not currently visible, either via the scroll bar or via filter(s)
+        3. The "DESELECT ALL" button deselects all members and clears the email address box
     3. Email addresses may then be copied and pasted into an email program for sending (it is recommended to use the bcc: option for emails addressed to large groups of members)
 
 ## Filtering
