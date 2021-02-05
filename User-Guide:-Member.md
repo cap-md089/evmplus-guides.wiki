@@ -49,7 +49,7 @@ Members have permissions to view information and sign up for events when signed 
 3. The unit team list is displayed.  Each team listing on this page includes the team name hyperlink (highlighted by the red arrow below), the team description, and the number of members of the team.  Click on the team name hyperlink to view details on team membership.
     * ![Team list page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_a3_CadetStaffTeam.png)
 
-4. Team list details for the Cadet Staff team are displayed in the image below.  This page shows the team title, team description, Senior Member mentor/lead, Cadet lead (if assigned), and the names of the team members.  For the auto-generated Cadet Staff team, Cadet duty positions, as assigned in eServices are also displayed.
+4. Team list details for the Cadet Staff team are displayed in the image below.  This page shows the team title, team description, Senior Member mentor/lead, Cadet lead (if assigned), and the names of the team members.  For the auto-generated Cadet Staff team, Cadet duty positions, as assigned in eServices, are also displayed.
     * ![Cadet Staff team list](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_a4_CadetStaffTeamList.png)
 
 5. Email address information for a team is accessible by clicking the "Team contact info" link.  This will navigate to the email selector page, pre-filtered to only include those members of the team currently being viewed.
