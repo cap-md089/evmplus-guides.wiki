@@ -1,6 +1,6 @@
 * [Establish Account](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account)
 * [User Guide](https://github.com/cap-md089/evmplus-guides/wiki/Home)
-    * [Public](https://github.com/cap-md089/evmplus-guides/wiki/User-Guide:-Public)
+    * [Public](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Public)
     * [Member](https://github.com/cap-md089/evmplus-guides/wiki/User-Guide:-Member)
     * [Email Selector](https://github.com/cap-md089/evmplus-guides/wiki/User-Guide:-Email-Selector)
     * [Point of Contact](https://github.com/cap-md089/evmplus-guides/wiki/User-Guide:-Point-of-Contact)
