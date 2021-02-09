@@ -1,4 +1,4 @@
-### The Event Manager User Guide is split in sections based on the role of the person interacting with the site.  Functions and information are described in the following sections:
+### The Event Manager Operator Guide is split in sections based on the role of the person interacting with the site.  Functions and information are described in the following sections:
 #### [Public](https://github.com/cap-md089/evmplus-guides/wiki/User-Guide:-Public) - publicly available (without requiring authentication)
 #### [Member](https://github.com/cap-md089/evmplus-guides/wiki/User-Guide:-Member) - available to every authenticated member
 #### [Email Selector](https://github.com/cap-md089/evmplus-guides/wiki/User-Guide:-Email-Selector) - available to authenticated members&sup1;
