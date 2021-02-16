@@ -23,10 +23,10 @@ The public calendar is viewable from multiple locations, depending on the config
 2. External website Google Calendar presentation
     1. The Google Calendar is automatically populated by the EvMPlus site and contains identical event information.
     2. This is what the Google Calendar looks like when it is embeded directly into a custom web page (such as the Maryland Wing website)
-        * ![Calendar Embed](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_c_CalendarEmbed.png)
+        * ![Calendar Embed](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_h_CalendarEmbed.png)
 
     3. This is what the Google Calendar looks like when it is embeded into a SiteViz NHQ sponsored website (available to all CAP units for free)
-            * ![SiteViz Embed](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_d_CalendarSiteViz.png)
+            * ![SiteViz Embed](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_i_CalendarSiteViz.png)
 
 ## View public event information
 1. Event manager website event detail presentation
@@ -40,7 +40,7 @@ The public calendar is viewable from multiple locations, depending on the config
             * ![EvMPlus Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_b_CalendarView.png)
 
         4. Event details will be displayed in a dedicated page like the example below.
-            * ![EvMPlus Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_e_EventDetails.png)
+            * ![EvMPlus Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_j_EventDetails.png)
 
 2. Google calendar event detail presentation
     1. This view is presented from an embedded Google calendar.
@@ -48,5 +48,5 @@ The public calendar is viewable from multiple locations, depending on the config
         1. Use the scroll bar as required to view all available details.
         2. Click on the (map) link at the top of the pop-up window to view the event location on Google Maps.
         3. Use the link provided in the Google Calendar details (ie: https://md001.evmplus.org/eventviewer/184/) to open in a web browser and view the EvMPlus event detail page as shown in item d. of the section above.
-            * ![Google Calendar Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_f_EventDetailsEmbed.png)
+            * ![Google Calendar Event Detail](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_k_EventDetailsEmbed.png)
 
