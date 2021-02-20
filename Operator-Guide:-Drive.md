@@ -3,7 +3,7 @@ The Drive page displays an interface for managing files and folders.  Several Dr
 
 ## Navigating to the Drive Page
 The Drive page may be accessed from the Administration tab as shown below.  Click on the Administration tab from any page, then click on the "Go there now" link in the "Drive information" widget.
-    * ![Accessing Drive](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_a_Main.png)
+     ![Accessing Drive](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_a_Main.png)
 
 ## Drive Areas
 There are three main areas in which files may be acted upon.  Each area is described in detail below.
