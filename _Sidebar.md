@@ -2,6 +2,7 @@
 * [Operator Guide](https://github.com/cap-md089/evmplus-guides/wiki/Home)
     * [Public](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Public)
     * [Member](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Member)
+    * [Drive](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Drive)
     * [Email Selector](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Email-Selector)
     * [Point of Contact](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Point-of-Contact)
     * [Manager](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Manager)
