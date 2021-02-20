@@ -1,1 +1,1 @@
-This page describes the file storage features
+This page will describe the file storage features
