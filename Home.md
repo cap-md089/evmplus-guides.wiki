@@ -1,6 +1,7 @@
 ### The Event Manager Operator Guide is split in sections based on the role of the person interacting with the site.  Functions and information are described in the following sections:
 #### [Public](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Public) - publicly available (without requiring authentication)
 #### [Member](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Member) - available to every authenticated member
+#### [Drive](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Drive) - available to every authenticated member
 #### [Email Selector](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Email-Selector) - available to authenticated members&sup1;
 #### [Point of Contact](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Point-of-Contact) - available to event points of contact
 #### [Manager](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Manager) - available to managers and event points of contact
