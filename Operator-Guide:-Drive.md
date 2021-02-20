@@ -15,23 +15,23 @@ There are three main areas in which files may be acted upon.  Each area is descr
 Each Drive area has identical functionality.  Files may be uploaded, deleted, shared, or moved.
 *  Uploading files and folders
 Files or folders may be uploaded by using the upload interface available in every Drive view.  It is depicted below.  
-    * ![Drive Main Window](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_b_Main.png)
+     ![Drive Main Window](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_b_Main.png)
 
 Files or folders may be uploaded by clicking the "SELECT FILES TO UPLOAD" button and browsing to the desired items using the file dialog window.
-    * ![File Upload Window](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_c_UploadFile.png)
+     ![File Upload Window](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_c_UploadFile.png)
 
 Files or folders may also be uploaded by using a "drag and drop" function from a file manager window to the designated area as depicted below.
-    * ![Drag and Drop](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_d_DragFile.png)
+     ![Drag and Drop](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_d_DragFile.png)
 
 Files are displayed in the area below the upload interface for the presently displayed folder.
-    * ![Uploaded File](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_e_FileUploaded.png)
+     ![Uploaded File](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_e_FileUploaded.png)
 
 By clicking once on a file or folder, the options dialog will be displayed.  Folders have options available which are identical to file options.  Clicking on the "Delete" link removes the file or folder (and all folder contents) from the Drive application.
-    * ![File Options](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_f_FileOptions.png)
+     ![File Options](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_f_FileOptions.png)
 
 Clicking on the "Sharing" icon displays the sharing dialog window.  From this window files and folders may be shared to individual members within the unit, teams within the unit, all unit members, all authenticated members (any MDWG member), or publicly (no authentication required to download the file).
-    * ![Sharing Options](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_g_FileSharing.png)
+     ![Sharing Options](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_g_FileSharing.png)
 
 Additionally, sharing options may be set to read-only or read and write, and sharing options may be changed at any time.
-    * ![Permissions Options](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_h_GlobalPermissions.png)
+     ![Permissions Options](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_h_GlobalPermissions.png)
 
