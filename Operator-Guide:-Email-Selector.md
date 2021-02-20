@@ -8,12 +8,12 @@ The email selector page may be accessed from a team page or, if the member is a 
 
 ## Main View
 The main view of the email selector page is depicted below
-    ![Team page link](https://github.com/cap-md089/evmplus-guides/blob/master/files/06_a_EmailSelectorPage.png)
+    ![Email Selector Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/06_a_EmailSelectorPage.png)
 
 ## Selecting
 1. Selections may be made by clicking on a member's name in the listbox or by clicking on the buttons at the top of the page.  If there are more members to list than available room in the listbox, a vertical scroll bar will be displayed and the additional members will only be visible if the view is scrolled down
 2. When highlighted, available email addresses for that member are displayed in the text box at the bottom of the page
-    * ![Team page link](https://github.com/cap-md089/evmplus-guides/blob/master/files/06_b_EmailSelectorSimpleFilter.png)
+    * ![Simple Filtering](https://github.com/cap-md089/evmplus-guides/blob/master/files/06_b_EmailSelectorSimpleFilter.png)
 
 3. Selecting members
     1. Clicking a member's name will toggle on/off the highlight of the member's name
@@ -24,4 +24,7 @@ The main view of the email selector page is depicted below
     3. Email addresses may then be copied and pasted into an email program for sending (it is recommended to use the bcc: option for emails addressed to large groups of members)
 
 ## Filtering
-1. Filtering members displayed in the list
+1. Filtering members displayed in the list is accomplished through the use of Simple (or Name) filtering or advanced filtering.  Members may be filtered by full or partial elements of CAPID, Flight, Name, or Grade (Rank).
+    * ![Advanced Filtering](https://github.com/cap-md089/evmplus-guides/blob/master/files/06_c_EmailSelectorAdvancedFilter.png)
+
+
