@@ -8,7 +8,7 @@ The Drive page may be accessed from the Administration tab as shown below.  Clic
 ## Drive Areas
 There are three main areas in which files may be acted upon.  Each area is described in detail below.
 1.  Personal Drive - this area is a space available for every member to store files.  Files may be shared with others through the use of explicit permissions and web links.
-2.  Unit Drive - this area, labeled simply "Drive" is a common area for squadron members with 'File Access' permission to organize, store, and retrieve files.
+2.  Unit Drive - this area, labeled simply "Drive" is a common area for squadron members with 'File Access' permission to organize, store, retrieve, and share files and folders.
 3.  Event Drive - this area is where files associated with events are stored.
 
 ## Drive Functions
