@@ -11,8 +11,8 @@ There are three main areas in which files may be acted upon.  Each area is descr
 2.  Unit Drive - this area, labeled simply "Drive" is a common area for squadron members with 'File Access' permission to organize, store, retrieve, and share files and folders.
 3.  Event Drive - this area is where files associated with events are stored.
 
-## Drive Functions
-Each Drive area has identical functionality.  Files may be uploaded, deleted, shared, or moved.
+## Personal Drive and Unit Drive Functions
+The Personal Drive and Unit Drive areas have identical functionality.  Files may be uploaded, deleted, shared, or moved.
 *  Uploading files and folders
 Files or folders may be uploaded by using the upload interface available in every Drive view.  It is depicted below.  
      ![Drive Main Window](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_b_Main.png)
@@ -35,3 +35,5 @@ Clicking on the "Sharing" icon displays the sharing dialog window.  From this wi
 Additionally, sharing options may be set to read-only or read and write, and sharing options may be changed at any time.
      ![Permissions Options](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_h_GlobalPermissions.png)
 
+## Event Drive Functions
+Event Drive files may be selected from Personal Drive or Unit Drive files, or they may be uploaded.  At this time, only those with event edit permission (Point of Contact, Manager, etc.) have access to upload, organize, or download Event Drive files.  In a future release, Event Drive files will be displayed to the appropriate audience (Public, Member, POC) in the eventviewer page.
