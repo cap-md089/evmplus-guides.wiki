@@ -21,7 +21,7 @@
 
 7. Within minutes you will receive an email similar to the one depicted below.  
     1. If you haven't received the email within 5 minutes, please check the spam folder in your email program.  
-    2. If the email is still unlocated, please contact EvMPlus Support at [support@evmplus.org](mailto:support@evmplus.org).
+    2. If the email is still unlocated, please contact our support team at [eventsupport@md.cap.gov](mailto:eventsupport@md.cap.gov).
 8. In the email received, click on the "Confirm account creation" link as depicted below.  
     * ![Create Account](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_g_AccountEmail.png)
 
@@ -39,5 +39,5 @@
 3. Provide the requested information and an email will be sent to your eServices email address containing your username or a link to reset your password.
         * ![Create Account](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_i_RecoverCredentials.png)
 
-4. If the username and password does not correctly following these steps, contact support@evmplus.org
+4. If the username and password does not correctly following these steps, contact our support team at [eventsupport@md.cap.gov](mailto:eventsupport@md.cap.gov)
 
