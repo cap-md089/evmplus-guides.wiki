@@ -44,17 +44,17 @@ From the Event Viewer page, a POC can click the 'Show emails' link to display a 
     ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_e2_Attendance.png)
 
 The attendance spreadsheet contains event and member attendee information.  It is available to POCs for download by clicking on the 'Download Attendance Spreadsheet' link on the Event Viewer page immediately above the attendance listing.
-    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f1_Attendance.png)
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f1_Spreadsheet.png)
 
 The first tab of the attendance spreadsheet shows event and custom attendance field information such as name and pre-fill values.
-    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f2_Attendance.png)
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f2_Spreadsheet.png)
 
 This example shows the custom attendance field selections (as seen on the edit event page) for the displayed spreadsheet.
-    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f3_Attendance.png)
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f3_Spreadsheet.png)
 
 The second tab of the attendance spreadsheet shows attendee information and values of custom attendance fields for each member.
-    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f4_Attendance.png)
-    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f5_Attendance.png)
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f4_Spreadsheet.png)
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f5_Spreadsheet.png)
 
 
 
