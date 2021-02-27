@@ -38,4 +38,4 @@ These FAQs are organized by topic area and are accessible via the quick links be
 
 ## Security
 ### Is my contact information publicly available?
-#### No, contact information is only available to authenticated (signed in) members.  Additionally, contact information may bee 
+#### No, contact information is only available to authenticated (signed in) members.  Additionally, contact information may be removed from 
