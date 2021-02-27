@@ -23,6 +23,8 @@ These FAQs are organized by topic area and are accessible via the quick links be
     * Parent/guardian accounts are in the requested feature list, but are not yet available for use.
 * If there is more than one CAP member in a family, do each of them require a separate account?
     * Yes, each member requires a separate account.  This is because of the one-click event signup and customized by-member permissions that this system uses.  Each member potentially has different permissions based on their duty assignment.
+* I have someone interested in becoming a member.  Can I add them to our ‘mailing list’ for all-hands announcements?
+    * Yes!  EvMPlus has a prospective member function in which a unit may grant an account to a non-member who then appears in the email selector for the unit.  That non-member account may be deleted or merged with a member account as desired.
 
 [Quick Links](#quick-links)
 
@@ -46,6 +48,9 @@ These FAQs are organized by topic area and are accessible via the quick links be
 
 ## Security
 * Is my contact information publicly available?
-    * No, contact information is only available to authenticated (signed in) members.  Additionally, contact information may be removed from 
+    * No, contact information is only available to authenticated (signed in) members.  Additionally, contact information may be removed from POC entries on individual events if desired.
+* Is my information secure?
+    * Yes!  EvMPlus employs data at rest encryption and secure, encrypted web access.  The data storehouse is in a physically secure location protected behind fences and locks as well as a software firewall and multiple layers of security.
+    * Though not required, the site meets or exceeds FERPA and CCPA regulatory requirements.
 
 [Quick Links](#quick-links)
