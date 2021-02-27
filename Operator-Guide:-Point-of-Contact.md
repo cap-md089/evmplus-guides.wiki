@@ -1,4 +1,4 @@
-# Description
+# Points of Contact
 * A Point of Contact is a person who has information about a particular event.  A Point of Contact may be internal to the specific organization (within a unit account or within the Maryland Wing) or it may be external to that organization.  Internal Points of Contact have contact information automatically populated upon selection from eServices data, with an option to remove or change the phone or email associated with a particular event.
 * In addition to all permissions of a Member, Points of Contact have permissions to modify event information and view additional event and attendance information for those events for which they have been assigned as a Point of Contact in the system.
 ## Detailed information
