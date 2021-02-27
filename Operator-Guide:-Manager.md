@@ -1,4 +1,4 @@
-## Description
+# Manager
 Managers have permissions above that of a Member and Point of Contact in that they have Point of Contact level editing permissions across all events for that unit.
 ## Detailed Information
 The Event List for a member assigned as Manager is displayed below.  Managers have 'edit' permissions for all events; note that there is an 'edit' link for all events.
