@@ -4,8 +4,27 @@
 
 ## Administrator Functions
 Site Administrators have access to functionality necessary to manage members and many site configuration items.
-    ![Site Administration]()
+    ![Site Administration](https://github.com/cap-md089/evmplus-guides/blob/master/files/09_a_Admin.png)
+
 
 ### Duty Positions
 Using the site, duty positions may be temporarily assigned to cadets.  This is to enable elevated access for a short period of time.  For example, if a cadet Flight Sergeant will be unavailable for several weeks, another cadet may be temporarily 'promoted' to flight sergeant in order to carry out the flight sergeant duties in the absence of the normal cadet.
+    ![Duty Positions](https://github.com/cap-md089/evmplus-guides/blob/master/files/09_b_DutyPositions.png)
     
+### Flight Assignments
+Flight membership may be adjusted to meet squadron membership and activity.  This page is used to assign specific members to a specific flight.
+    ![Flight Assignments](https://github.com/cap-md089/evmplus-guides/blob/master/files/09_c_FlightAssignments.png)
+
+### Site Configuration
+Parameters specific to a flight may be adjusted at this page.  A sample screen is shown below.
+    ![Site Configuration](https://github.com/cap-md089/evmplus-guides/blob/master/files/09_d_SiteConfiguration.png)
+
+### Permissions Management
+This page is where individual members may be authorized specific permissions within the site.
+    ![Permissions](https://github.com/cap-md089/evmplus-guides/blob/master/files/09_e1_Permissions.png)
+
+### Custom Permissions
+This is a feature to assign specific permissions at a very granular level.
+    ![Custom Permissions](https://github.com/cap-md089/evmplus-guides/blob/master/files/09_e2_CustomPermissions.png)
+
+
