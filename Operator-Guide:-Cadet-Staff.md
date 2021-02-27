@@ -5,5 +5,5 @@
 ## Flight Contact
 Flight Staff are presented with the option to view contact information for the cadets in their flight, as assigned by Senior Member staff.  To access this, Cadet Staff should click on the "ADMINISTRATION" tab at the top of the page, then click on 'Connect with them' in the 'Flight Contact' widget.
 
-     ![Administration Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/08_a_Admin.png)
-     ![Flight Contact Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/08_b_Contact.png)
+![Administration Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/08_a_Admin.png)
+![Flight Contact Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/08_b_Contact.png)
