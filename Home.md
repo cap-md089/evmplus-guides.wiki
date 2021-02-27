@@ -9,4 +9,6 @@
 #### [Administrator](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Administrator) - available to site administrators
 [Click here](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account) for instructions on establishing an EVMPlus account
 
+### [Frequently Asked Questions](https://github.com/cap-md089/evmplus-guides/wiki/FAQ)
+
 &sup1; Team email selector pages are available to all authenticated members.  The unit email selector page is available to Senior Members and Cadet Executive Staff (Cadet Commander, Cadet Deputy Commander, and Cadet Executive Officer)
