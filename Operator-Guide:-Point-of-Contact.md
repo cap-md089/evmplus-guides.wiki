@@ -1,6 +1,52 @@
-## Description
+# Description
 * A Point of Contact is a person who has information about a particular event.  A Point of Contact may be internal to the specific organization (within a unit account or within the Maryland Wing) or it may be external to that organization.  Internal Points of Contact have contact information automatically populated upon selection from eServices data, with an option to remove or change the phone or email associated with a particular event.
 * In addition to all permissions of a Member, Points of Contact have permissions to modify event information and view additional event and attendance information for those events for which they have been assigned as a Point of Contact in the system.
 ## Detailed information
-The Event List for a member assigned as Point of Contact for some events is displayed below, highlighting the additional links that are present for a Point of Contact over a member without elevated permissions.
-    * ![POC Event List View](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_a_EditEvents.png)
+The Event List for a member assigned as Point of Contact for some events is displayed below, highlighting the additional links that are present for a Point of Contact compared to a member without elevated permissions.
+    ![POC Event List View](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_a_EditEvents.png)
+
+## Event Viewer functions
+The event viewer page for a POC contains functions not available to non-POC members.  The page is shown below and descriptions for each function are provided below the image.
+    ![POC Event View](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_a_EventViewer.png)
+
+    1. The 'Edit event' link will display the 'Eventform' page which allows POCs to adjust event information.  Specific functions are described in detail below.
+    2. The 'Move event' link displays a pop-up window to move the event start date/time.  Select the event 'Start' time and the 'Meet', 'End', and 'Pickup' times will be adjusted accordingly to match the relative times in the current event.
+    3. The 'Copy event' link displays a pop-up window similar to the 'Move event' link, with the option to set the event status of the new event to something different than the copied event.  This is useful when using past events as a template to duplicate calendar events for future occurrences.
+    4. The 'Delete event' link displays a confirmation dialogue box.  If confirmed, the event will be removed from the calendar
+    5. The 'View audit log' link displays the 'Audit Viewer' page.  This page lists all creation, change, and debrief item activity for the event.
+    ![POC Audit Log](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_d1_AuditLog.png)
+
+    6. The 'Attendance scanner' link signs out the current member and opens a session where the only member privileges are to add attendance records to the current event.  No other elevated permissions are accessible once this link is activated.  To return to full permissions, sign out of the scan add session and sign back in as a member with POC permission.
+    7.  The 'Add attendance' link displays the add attendance page.
+    ![Add Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_d2_AttendanceAdd.png)
+
+### Edit Event
+The edit event page allows for modifying all aspects of a calendar event.  It is a single, multi-part form with numerous options to organize and communicate event and attendance activity.  Functionality of the edit event page is displayed in the images below.
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b01_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b02_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b03_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b04_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b05_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b06_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b07_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b08_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b09_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b10_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b11_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b12_EditEvent.png)
+    ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b13_EditEvent.png)
+
+### Attendance functions
+
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_e1_Attendance.png)
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_e2_Attendance.png)
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f1_Attendance.png)
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f2_Attendance.png)
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f3_Attendance.png)
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f4_Attendance.png)
+    ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f5_Attendance.png)
+
+
+
+
+
