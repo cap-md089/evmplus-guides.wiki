@@ -1,3 +1,4 @@
+* [Overview](https://github.com/cap-md089/evmplus-guides/wiki/Software-Design-Overview)
 * [Establish Account](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account)
 * [Operator Guide](https://github.com/cap-md089/evmplus-guides/wiki/Home)
     * [Public](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Public)
@@ -8,4 +9,4 @@
     * [Manager](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Manager)
     * [Cadet Staff](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Cadet-Staff)
     * [Administrator](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Administrator)
-* [Overview](https://github.com/cap-md089/evmplus-guides/wiki/Software-Design-Overview)
+* [FAQ](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Administrator)
