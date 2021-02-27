@@ -37,12 +37,22 @@ The edit event page allows for modifying all aspects of a calendar event.  It is
     ![Edit Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_b13_EditEvent.png)
 
 ### Attendance functions
+There are several helpful attendance functions available.  In addition to members signing up for events themselves, scan add attendance, and POC ability to add members to events, there are methods to view and interact with attendance records after they are added/established.
 
+From the Event Viewer page, a POC can click the 'Show emails' link to display a pop-up window with all primary email addresses, including parent email addresses for cadet members.  These values can then be pasted into an email program for sending.  A similar function exists to capture the CAPIDs of all attendee records.
     ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_e1_Attendance.png)
     ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_e2_Attendance.png)
+
+The attendance spreadsheet contains event and member attendee information.  It is available to POCs for download by clicking on the 'Download Attendance Spreadsheet' link on the Event Viewer page immediately above the attendance listing.
     ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f1_Attendance.png)
+
+The first tab of the attendance spreadsheet shows event and custom attendance field information such as name and pre-fill values.
     ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f2_Attendance.png)
+
+This example shows the custom attendance field selections (as seen on the edit event page) for the displayed spreadsheet.
     ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f3_Attendance.png)
+
+The second tab of the attendance spreadsheet shows attendee information and values of custom attendance fields for each member.
     ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f4_Attendance.png)
     ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_f5_Attendance.png)
 
