@@ -1,4 +1,4 @@
-# EvMPlus Member Features
+# Event Manager Member Features
 This is the group of people who are Civil Air Patrol members and would have some interest in understanding about or participating in events.
 Members use the system to view event details and to indicate intent in participating in events by signing up.
 Members have permissions to view information and sign up for events when signed into the system via authenticated login.
@@ -20,7 +20,7 @@ Members have permissions to view information and sign up for events when signed 
 
 
 ## Sign in
-### Much of the dynamic site content is specific to particular roles, permissions, or individual achievements.  To access that content a member must have an EvMPlus account (click [here](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account) for instructions on establishing an account) and be signed into the website.
+### Much of the dynamic site content is specific to particular roles, permissions, or individual achievements.  To access that content a member must have an Event Manager account (click [here](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account) for instructions on establishing an account) and be signed into the website.
 1. Browse to a unit page (ie: https://md.evmplus.org or https://stmarys.evmplus.org) and click on "Sign in"
     * ![Sign In](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
 
@@ -36,7 +36,7 @@ Members have permissions to view information and sign up for events when signed 
 2. Cadets only will be presented with promotion requirements.  This presentation is dynamically generated based on eServices data for the cadet signed in.  
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_b_PromotionRequirements.png)
 
-3. Each cadet's presentation includes lots of helpful information to inform them of what they need to do to promote, including links to resources specific to the cadet's current achievement.  If a cadet has completed a promotion requirement (as documented in eServices) it is reflected in this presentation.  eServices information for all of Maryland Wing is refreshed in EvMPlus every evening at approximately midnight EST.
+3. Each cadet's presentation includes lots of helpful information to inform them of what they need to do to promote, including links to resources specific to the cadet's current achievement.  If a cadet has completed a promotion requirement (as documented in eServices) it is reflected in this presentation.  eServices information for all of Maryland Wing is refreshed in Event Manager every evening at approximately midnight EST.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_c_PromotionRequirements.png)
 #### [Quick Links](#quick-links)
 
@@ -58,7 +58,7 @@ Members have permissions to view information and sign up for events when signed 
 #### [Quick Links](#quick-links)
 
 ## View calendar member content
-### Authenticated members are potentially presented with additional events on the EvMPlus calendar, if they are assigned specific eServices duty position(s) or they are assigned certain EvMPlus permission level(s) as indicated below.
+### Authenticated members are potentially presented with additional events on the Event Manager calendar, if they are assigned specific eServices duty position(s) or they are assigned certain Event Manager permission level(s) as indicated below.
 1. Sign in.
 2. Click on the "CALENDAR" tab.
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_d_CalendarMemberView.png)
@@ -72,7 +72,7 @@ Members have permissions to view information and sign up for events when signed 
     6. Striped Dark Green = Draft Event [Note 1] ![Draft Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_e_DraftEvent.png)
     7. Striped Light Green = Draft Team Event [Note 1] ![Draft Team Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_f_DraftTeamEvent.png)
 
-[Note 1]: Draft Events are only displayed on the EvMPlus calendar (not on the Google calendar), and only displayed when the member is signed in and one of the following conditions is met:
+[Note 1]: Draft Events are only displayed on the Event Manager calendar (not on the Google calendar), and only displayed when the member is signed in and one of the following conditions is met:
 * Conditions:
     * Member is assigned one of the following duty positions in eServices (all draft events are displayed)
         * Operations Officer
@@ -103,9 +103,9 @@ Members have permissions to view information and sign up for events when signed 
 #### [Quick Links](#quick-links)
 
 ## Event debrief function
-### Upon completion of an event, EvMPlus enables members to provide feedback to improve future events.
+### Upon completion of an event, Event Manager enables members to provide feedback to improve future events.
 1. Sign in.
-2. Browse to the event of interest using the unit EvMPlus calendar page or a link sent via email or other message.  
+2. Browse to the event of interest using the unit Event Manager calendar page or a link sent via email or other message.  
 3. After an event is marked as "Complete" or "Cancelled" a link is displayed to allow for collection of debrief items. 
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h1_DebriefLink.png)
 
@@ -127,7 +127,7 @@ Members have permissions to view information and sign up for events when signed 
 #### [Quick Links](#quick-links)
 
 ## Modify sign up information
-### Situations change which may necessitate a change of plan regarding intended participation in an event.  Indicating this change in EvMPlus is an easy process outlined below.
+### Situations change which may necessitate a change of plan regarding intended participation in an event.  Indicating this change in Event Manager is an easy process outlined below.
 1. Sign in.
 2. Browse to the event of interest using the unit EvMPlus calendar page or a link sent via email or other message.  
 3. Type in any amplifying information in the Comments text box.
