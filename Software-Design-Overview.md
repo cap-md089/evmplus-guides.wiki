@@ -1,5 +1,5 @@
 ## Purpose
-The purpose of the Event Manager Plus software suite is to facilitate effective communication within and in between Civil Air Patrol units and their members.  Specifically, Event Manager is designed to provide:
+The purpose of the Event Manager software suite is to facilitate effective communication within and in between Civil Air Patrol units and their members.  Specifically, Event Manager is designed to provide:
 1. Secure information storage and transfer
 2. Improved coordination and communication
 3. Appropriate access control and delegation
