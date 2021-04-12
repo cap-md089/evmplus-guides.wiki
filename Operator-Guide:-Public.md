@@ -7,7 +7,7 @@ The public calendar is viewable from multiple locations, depending on the config
 1. Event manager website presentation
     1. This view is presented directly from the event manager website and is always available regardless of other configuration options
     2. The main presentation is a monthly view.  To view the monthly calendar, follow these steps:
-        1. Browse to a unit page (ie: https://md.evmplus.org or https://stmarys.evmplus.org)
+        1. Browse to a unit page (ie: https://md.events.md.cap.gov or https://stmarys.events.md.cap.gov)
             * ![Main Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_a_Main.png)
 
         2. Click on the "Calendar" tab.  
