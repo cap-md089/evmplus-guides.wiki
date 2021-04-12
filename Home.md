@@ -7,7 +7,7 @@
 #### [Manager](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Manager) - available to managers and event points of contact
 #### [Cadet Staff](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Cadet-Staff) - available to cadets appointed to a staff role
 #### [Administrator](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Administrator) - available to site administrators
-[Click here](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account) for instructions on establishing an EVMPlus account
+[Click here](https://github.com/cap-md089/evmplus-guides/wiki/Establish-Account) for instructions on establishing an Event Manager account
 
 ### [Frequently Asked Questions](https://github.com/cap-md089/evmplus-guides/wiki/FAQ)
 
