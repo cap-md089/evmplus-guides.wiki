@@ -1,5 +1,5 @@
 ## Purpose
-The purpose of the Event Manager Plus software suite is to facilitate effective communication within and in between Civil Air Patrol units and their members.  Specifically, EvMPlus is designed to provide:
+The purpose of the Event Manager Plus software suite is to facilitate effective communication within and in between Civil Air Patrol units and their members.  Specifically, Event Manager is designed to provide:
 1. Secure information storage and transfer
 2. Improved coordination and communication
 3. Appropriate access control and delegation
@@ -26,4 +26,4 @@ This software is the sixth iteration of a system by where eServices data are int
 * [CAP National Headquarters Member Site](https://www.capnhq.gov)
 * [CAP Public Site](https://www.gocivilairpatrol.com)
 ## Overview
-Event Manager+ (EvMPlus) is a full featured website with tiered permissions, integration with the Civil Air Patrol National Headquarters membership and qualification database, integration with Google calendar, cross unit integration, and easy one-click signup for events.  It is a custom built web server with database storage and web browser rendered client.  The site publishes event information on a custom calendar, custom event display pages, and display on an associated Google calendar.  Members may sign up to indicate intended participation in events, and events can be linked between unit calendars. 
+Event Manager is a full featured website with tiered permissions, integration with the Civil Air Patrol National Headquarters membership and qualification database, integration with Google calendar, cross unit integration, and easy one-click signup for events.  It is a custom built web server with database storage and web browser rendered client.  The site publishes event information on a custom calendar, custom event display pages, and display on an associated Google calendar.  Members may sign up to indicate intended participation in events, and events can be linked between unit calendars. 
