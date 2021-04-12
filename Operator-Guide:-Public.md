@@ -1,4 +1,4 @@
-# EvMPlus Public Features
+# Event Manager Public Features
 Information on the calendar which is publicly available includes event arrangement, event timing, logistics information, and Point of Contact name(s).  
 
 
@@ -21,7 +21,7 @@ The public calendar is viewable from multiple locations, depending on the config
             5. Green = Team Event ![Team Event](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_g_TeamEvent.png)
 
 2. External website Google Calendar presentation
-    1. The Google Calendar is automatically populated by the EvMPlus site and contains identical event information.
+    1. The Google Calendar is automatically populated by the Event Manager site and contains identical event information.
     2. This is what the Google Calendar looks like when it is embeded directly into a custom web page (such as the Maryland Wing website)
         * ![Calendar Embed](https://github.com/cap-md089/evmplus-guides/blob/master/files/02_h_CalendarEmbed.png)
 
