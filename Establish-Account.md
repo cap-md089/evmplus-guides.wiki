@@ -1,5 +1,5 @@
-# Establishing an EvMPlus account
-1. Browse to a unit page (ie: https://md.evmplus.org or https://stmarys.evmplus.org)
+# Establishing an Event Manager account
+1. Browse to a unit page (ie: https://md.events.md.cap.gov or https://stmarys.events.md.cap.gov)
 2. Click on "Sign In" as shown below
     * ![Sign In](https://github.com/cap-md089/evmplus-guides/blob/master/files/01_b_SignIn.png)
 
