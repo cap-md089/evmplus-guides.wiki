@@ -9,4 +9,5 @@
     * [Manager](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Manager)
     * [Cadet Staff](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Cadet-Staff)
     * [Administrator](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Administrator)
+    * [Reports](https://github.com/cap-md089/evmplus-guides/wiki/Operator-Guide:-Reports)
 * [FAQ](https://github.com/cap-md089/evmplus-guides/wiki/FAQ)
