@@ -1,1 +1,67 @@
-This is the reports page
+# Reports
+The Reports widget allows authorized members to generate dynamically filled reports.  There is currently one report available; additional reports should be available by the end of calendar year 2021.
+
+## Navigating to the Reports Widget
+The Reports widget may be accessed from the Administration tab as shown below.  Click on the Administration tab from any page, then find the "Reports" widget.
+     ![Accessing Drive](https://github.com/cap-md089/evmplus-guides/blob/master/files/07_a_Main.png)
+
+## SQR 60-1 Cadet status report
+This report represents the cadets in a unit and information pertinent to Cadet Programs and Cadet staff leadership groups.  This representation provides an 'at a glance' view of squadron achievements and status.  There is a main section for full members and a secondary section which lists the names of prospective member cadets.  
+
+### The columns in the main section are as follows:
+1.  Grade - The cadet's current grade.
+2.  Full Name - The cadet's full name.
+3.  CAPID - The cadet's CAP Identification number.
+4.  Flight - The flight in which the cadet is assigned in Event Manager.
+5.  Exp - Expiration of membership.  
+    * Blank indicates that the membership is current as of the report and will not expire in the 30 days coming.
+    * '<' indicates that the membership will expire in the coming 30 days.
+    * 'Y' indicates that the membership has expired.  These records will be continued to be displayed for 90 days following membership expiration.
+6.  Eligible - The date the cadet is eligible for the next promotion on the standard 56 day timeline.  This does NOT take into account accelerated promotion timelines afforded to JROTC cadets.
+7.  Next - The grade of the cadet upon completion of promotion requirements for the current achievement.  
+    * Grades that span multiple achievements will be reflected here by identifying the same grade as the current and next grades.  For example, for a cadet pursuing the Armstrong Achievement, the current grade will be listed as "C/CMSgt" and the 'Next' grade will also be listed as "C/CMSgt".
+8.  LeadLab - Leadership Laboratory status.
+    * Blank indicates that a Leadership test is required but has not been completed yet.
+    * 'N/A' indicates that a Leadership test is not required for the achievement.
+    * A date indicates the date that a passing score was achieved on the appropriate Leadership test.
+9.  AeroEd - Aerospace Education status.
+    * Blank indicates that an Aerospace test is required but has not been completed yet.
+    * 'N/A' indicates that an Aerospace test is not required for the achievement.
+    * A date indicates the date that a passing score was achieved on the appropriate Aerospace test.
+10.  SDA - Staff Duty Assignment.
+    * 'N/A' indicates that an SDA is not required for the achievement.
+    * 'Incomplete' indicates that one or more of the SDA requirements are not complete.  Consult eServices for additional details.
+    * A date indicates that all SDA requirements have been met and the date displayed is the date of the last completed elemeent of the SDA.
+11.  HFZ Exp - The date on which HFZ credit will not be available for the cadet.
+    * Blank or 'N/A' indicates no records were available to establish an expiration date.  A physical fitness test should be completed in order to establish eligibility.
+    * A date indicates the date on which HFZ credit will expire for the cadet.  For Phase I cadets, this is six months after the last attempted physical fitness test.  Phase I cadets do not have to pass the scoring criteria to receive promotion credit, they need only establish a baseline by participating in a physical fitness test event.  All other cadets credit window is established as expiring on a date six months after the last HFZ event in which the cadet passed the test requirements for their appropriate age.
+12.  Drill Test - Drill credit.
+    * 'N/A' indicates that a drill test is not required for the achievement.
+    * 'Drill 1', 'Drill 2', etc. indicate the drill test that should be administered to the cadet in order to provide credit for the achievement.
+    * 'Pt2' indicates that Part 2 of the Wright Brothers achievement should be administered to the cadet in order to provide credit for the achievement.
+    * A date indicates the date on which the cadet received credit for drill for the achievement.
+13.  Oath - The cadet oath.
+    * Blank indicates that the cadet has not yet received credit for the cadet oath for the achievement.
+    * 'Y' indicates that the cadet has received credit for the cadet oath for the achievement.
+14.  CharDev - Character Development.
+    * Blank indicates that the cadet has not received credit for participation in a Character Development session for the achievement.
+    * 'N/A' indicates that a Character Development session is not required for the achievement.
+    * A date indicates the date that the cadet received credit for participation in a Character Development session for the achievement.
+15.  Mentor? - Mentor credit.
+    * 'N/A' indicates that credit for mentoring other cadets is not required for the achievement.
+    * 'N' indicates that credit for mentoring other cadets is required but not yet complete for the achievement.
+    * 'Y' indicates that credit for mentoring other cadets is required for the achievement and is complete.
+16.  GES - General Emergency Services.
+    * Blank indicates that the cadet has not completed GES.
+    * 'Y' indicates that the cadet has completed GES.
+17.  O-Flights - Orientation Flights.
+    * The number of completed syllabus events for both powered and unpowered orientation flights is indicated in this column.
+    * Complete syllabus events are not necessarily flight events.  For example, if a cadet flew two syllabus 6 events, and one syllabus 7 event, it would be represented as '2p' because there are three more syllabus events for which the cadet is eligible.
+    * Zero syllabus events completed is represented by a 0 (zero) or _ (underscore)
+
+### The columns in the secondary section are as follows:
+1.  Full Name - The full name of the prospective cadet
+2.  NHQ Association? - Whether or not this prospective member record has been associated with a NHQ member record.
+
+
+
