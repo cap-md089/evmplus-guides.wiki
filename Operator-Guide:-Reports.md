@@ -32,7 +32,7 @@ This report represents the cadets in a unit and information pertinent to Cadet P
      * 'Incomplete' indicates that one or more of the SDA requirements are not complete.  Consult eServices for additional details.
      * A date indicates that all SDA requirements have been met and the date displayed is the date of the last completed elemeent of the SDA.
 11.  HFZ Exp - The date on which HFZ credit will not be available for the cadet.
-     * Blank or 'N/A' indicates no records were available to establish an expiration date.  A physical fitness test should be completed in order to establish eligibility.
+     * Blank indicates no records were available to establish an expiration date.  A physical fitness test should be completed in order to establish eligibility.
      * A date indicates the date on which HFZ credit will expire for the cadet.  For Phase I cadets, this is six months after the last attempted physical fitness test.  Phase I cadets do not have to pass the scoring criteria to receive promotion credit, they need only establish a baseline by participating in a physical fitness test event.  All other cadets credit window is established as expiring on a date six months after the last HFZ event in which the cadet passed the test requirements for their appropriate age.
 12.  Drill Test - Drill credit.
      * 'N/A' indicates that a drill test is not required for the achievement.
@@ -56,7 +56,7 @@ This report represents the cadets in a unit and information pertinent to Cadet P
 17.  O-Flights - Orientation Flights.
      * The number of completed syllabus events for both powered and unpowered orientation flights is indicated in this column.
      * Complete syllabus events are not necessarily flight events.  For example, if a cadet flew two syllabus 6 events, and one syllabus 7 event, it would be represented as '2p' because there are three more syllabus events for which the cadet is eligible.
-     * Zero syllabus events completed is represented by a 0 (zero) or _ (underscore)
+     * Zero syllabus events completed is represented by a _ (underscore) so that those who have not yet flown jump out too the eye as the page is scanned visually.
 
 ### The columns in the secondary section are as follows:
 1.  Full Name - The full name of the prospective cadet
