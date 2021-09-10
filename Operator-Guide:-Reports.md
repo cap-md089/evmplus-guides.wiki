@@ -56,7 +56,7 @@ This report represents the cadets in a unit and information pertinent to Cadet P
 17.  O-Flights - Orientation Flights.
      * The number of completed syllabus events for both powered and unpowered orientation flights is indicated in this column.
      * Complete syllabus events are not necessarily flight events.  For example, if a cadet flew two syllabus 6 events, and one syllabus 7 event, it would be represented as '2p' because there are three more syllabus events for which the cadet is eligible.
-     * Zero syllabus events completed is represented by a _ (underscore) so that those who have not yet flown jump out too the eye as the page is scanned visually.
+     * Zero syllabus events completed is represented by a _ (underscore) so that those who have not yet flown jump out to the eye as the page is scanned visually.
 
 ### The columns in the secondary section are as follows:
 1.  Full Name - The full name of the prospective cadet
