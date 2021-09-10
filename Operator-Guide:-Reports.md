@@ -1,8 +1,11 @@
 # Reports
 The Reports widget allows authorized members to generate dynamically filled reports.  There is currently one report available; additional reports should be available by the end of calendar year 2021.
 
+## Accessing the Reports Widget
+The reports widget is accessible to members with 'Promotion Management' permission in Event Manager.  By default, members assigned a permission level of 'Cadet Staff', 'Manager', or 'Admin' in the Permission Management page of Event Manager will have access to the Reports Widget.  Permission levels may be adjusted and specific permissions modified by unit Event Manager website administrators.
+
 ## Navigating to the Reports Widget
-The Reports widget may be accessed from the Administration tab as shown below.  Click on the Administration tab from any page, then find the "Reports" widget.
+The Reports widget may be accessed from the Administration tab.  Click on the Administration tab from any page, then find the "Reports" widget.
 
 ## SQR 60-1 Cadet status report
 This report represents the cadets in a unit and information pertinent to Cadet Programs and Cadet staff leadership groups.  This representation provides an 'at a glance' view of squadron achievements and status.  There is a main section for full members and a secondary section which lists the names of prospective member cadets.  
