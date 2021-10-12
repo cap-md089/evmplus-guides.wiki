@@ -72,7 +72,7 @@ This report represents the cadets in a unit and information pertinent to Cadet P
 This report represents the cadets in a unit and their associated goal PT scores.  It is organized into three tables of dynamic data and two tables of static score requirements.  The reports include NHQ members as well as prospective members.    
 
 ### Table 1, Phase 1 Cadets
-The first table contains only Phase 1 and prospective member cadets.  All of these cadets must attempt the physical fitness test to earn credit.
+The first table contains only Phase 1 and prospective member cadets.  All of these cadets must attempt the physical fitness test to earn credit.  Prospective member entries are not populated because birthdate/age is not an available entry for prospective members.  If a prospective member should participate, the organizer can determine the cadet's age and write in the required scores.
 
 ### Table 2, Phase 2-4 Cadets whose HFZ credit expires before MM/DD/YYYY
 The second table contains Phase 2 - 4 cadets whose HFZ credit will expire at the end of the month following the month in which the report is run.  This allows for advance notice and planning to ensure seamless coverage of HFZ credit and uninterrupted promotion opportunity.
