@@ -71,13 +71,17 @@ This report represents the cadets in a unit and information pertinent to Cadet P
 ## SQR 60-20 Cadet HFZ status report
 This report represents the cadets in a unit and their associated goal PT scores.  It is organized into three tables of dynamic data and two tables of static score requirements.  The reports include NHQ members as well as prospective members.    
 
-### The first table contains only Phase 1 and prospective member cadets.  All of these cadets must attempt the physical fitness test to earn credit.
+### Table 1, Phase 1 Cadets
+The first table contains only Phase 1 and prospective member cadets.  All of these cadets must attempt the physical fitness test to earn credit.
 
-### The second table contains Phase 2 - 4 cadets whose HFZ credit will expire at the end of the month following the month in which the report is run.  This allows for advance notice and planning to ensure seamless coverage of HFZ credit and uninterrupted promotion opportunity.
+### Table 2, Phase 2-4 Cadets whose HFZ credit expires before MM/DD/YYYY
+The second table contains Phase 2 - 4 cadets whose HFZ credit will expire at the end of the month following the month in which the report is run.  This allows for advance notice and planning to ensure seamless coverage of HFZ credit and uninterrupted promotion opportunity.
 
-### The third table contains Phase 2 - 4 cadets whose HFZ credit is not expiring.  This allows  quick reference to cadet staff who should be available to organize and execute, under supervision, the physical fitness test.
+### Table 3, Phase 2-4 Cadets whose HFZ credit is not expiring
+The third table contains Phase 2 - 4 cadets whose HFZ credit is not expiring.  This allows  quick reference to cadet staff who should be available to organize and execute, under supervision, the physical fitness test.
 
-### The last two tables contain the standards for Healthy Fitness Zone from CAPP 60-50 Active Cadet Fitness Guide.
+### Tables 4 & 5, Healthy Fitness Zone Standards
+The last two tables contain the standards for Healthy Fitness Zone from CAPP 60-50 Active Cadet Fitness Guide.
 
 ### The columns in the dynamic (first three) tables are as follows:
 1.  CAPID - The cadet's CAP Identification number.
