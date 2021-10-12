@@ -68,5 +68,29 @@ This report represents the cadets in a unit and information pertinent to Cadet P
 1.  Full Name - The full name of the prospective cadet
 2.  NHQ Association? - Whether or not this Event Manager prospective member record has been associated with a NHQ member record.
 
+## SQR 60-20 Cadet HFZ status report
+This report represents the cadets in a unit and their associated goal PT scores.  It is organized into three tables of dynamic data and two tables of static score requirements.  The reports include NHQ members as well as prospective members.    
 
+### The first table contains only Phase 1 and prospective member cadets.  All of these cadets must attempt the physical fitness test to earn credit.
+
+### The second table contains Phase 2 - 4 cadets whose HFZ credit will expire at the end of the month following the month in which the report is run.  This allows for advance notice and planning to ensure seamless coverage of HFZ credit and uninterrupted promotion opportunity.
+
+### The third table contains Phase 2 - 4 cadets whose HFZ credit is not expiring.  This allows  quick reference to cadet staff who should be available to organize and execute, under supervision, the physical fitness test.
+
+### The last two tables contain the standards for Healthy Fitness Zone from CAPP 60-50 Active Cadet Fitness Guide.
+
+### The columns in the dynamic (first three) tables are as follows:
+1.  CAPID - The cadet's CAP Identification number.
+2.  Full Name - The cadet's current grade and full name.
+3.  HFZ Expire Date - the date calculated as six months after a PT attempt (Phase 1) or after passing the PT test (Phases 2 - 4).  This is the time in which that HFZ score may be used to apply to a promotion event.
+4.  Pacer Req. - The pacer score required for the cadet to pass that element of the physical fitness test.
+5.  Pacer Score - Open space to hand write in the Pacer score.
+6.  Mile Run Req. - The score required for the cadet to pass that element of the physical fitness test.
+7.  Mile Run Score - Open space to hand write in the Mile Run score.
+8.  Curl Up Req. - The score required for the cadet to pass that element of the physical fitness test.
+9.  Curl Up Score - Open space to hand write in the Curl Up score.
+10.  Push Up Req. - The score required for the cadet to pass that element of the physical fitness test.
+11.  Push Up Score - Open space to hand write in the Push Up score.
+12.  Sit Reach Req. - The score required for the cadet to pass that element of the physical fitness test.
+13.  Sit Reach Score - Open space to hand write in the Sit Reach score.
 
