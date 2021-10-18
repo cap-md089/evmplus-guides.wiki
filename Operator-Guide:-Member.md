@@ -106,7 +106,7 @@ Members have permissions to view information and sign up for events when signed 
 ### Upon completion of an event, Event Manager enables members to provide feedback to improve future events.
 1. Sign in.
 2. Browse to the event of interest using the unit Event Manager calendar page or a link sent via email or other message.  
-3. After an event is marked as "Complete" or "Cancelled" a link is displayed to allow for collection of debrief items. 
+3. After an event drop off time has passed or the event status is set to "Cancelled" a link is displayed to allow for collection of debrief items. 
     * ![Sign In Page](https://github.com/cap-md089/evmplus-guides/blob/master/files/03_h1_DebriefLink.png)
 
 4. Each debrief item visibility may be indicated when submitted.  Items marked as "Managers Only" will only be displayed to designated Points of Contact or those with Manager permission on the site.  Items marked as "All Members" will be displayed to anyone signed into the site.
