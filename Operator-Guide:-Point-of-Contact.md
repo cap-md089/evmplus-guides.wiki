@@ -39,7 +39,7 @@ The edit event page allows for modifying all aspects of a calendar event.  It is
 ### Attendance functions
 There are several helpful attendance functions available.  In addition to members signing up for events themselves, scan add attendance, and POC ability to add members to events, there are methods to view and interact with attendance records after they are added/established.
 
-From the Event Viewer page, a POC can click the 'Show emails' link to display a pop-up window with all primary email addresses, including parent email addresses for cadet members.  These values can then be pasted into an email program for sending.  A similar function exists to capture the CAPIDs of all attendee records.
+From the Event Viewer page, a POC can click the 'Show emails' link to display a pop-up window with all primary email addresses, including parent email addresses for cadet members.  These values can then be pasted into an email program for sending.  A similar function exists to capture the CAPIDs **of attendee records with a status of Committed/Attended** -- no CAPIDs will be captured for those with an attendance status that indicates they did not participate.
     ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_e1_Attendance.png)
     ![Attendance](https://github.com/cap-md089/evmplus-guides/blob/master/files/04_e2_Attendance.png)
 
