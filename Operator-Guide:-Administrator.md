@@ -27,4 +27,23 @@ This page is where individual members may be authorized specific permissions wit
 This is a feature to assign specific permissions at a very granular level.
     ![Custom Permissions](https://github.com/cap-md089/evmplus-guides/blob/master/files/09_e2_CustomPermissions.png)
 
-
+Administer PT - No or Yes
+Assign tasks - No or Yes
+File management - Default or Full
+Flight Assign - No or Yes
+Muster sheet - No or Yes
+PT Sheet Management - No or Yes
+Promotion Management - No or Yes
+Assign temporary duty positions - No or Yes
+Event contact sheet - No or Yes
+Event link list - No or Yes
+ORM OPORD - No or Yes
+Prospective Member Management - No or Yes
+Create notifications - None or Global
+Manage events - No or Add draft events or Full
+Manage teams - No or Yes
+Set up Event Attendance Scanners - No or Yes
+View attendance - Personal or Others
+Permission Management - No or Yes
+View admin notifications - No or Yes
+Configure website - No or Yes
